@@ -1,0 +1,6663 @@
+{
+  "key": "odta",
+  "version": 1,
+  "name": {
+    "de-DE": "ODTA Domain Specifications v2.2",
+    "en-GB": "ODTA Domain Specifications v2.2"
+  },
+  "x-odta": "https://semantify.it/list/CRkyvcqGqeUu",
+  "x-ui-groups": [
+    {
+      "key": "general",
+      "label": {
+        "de-DE": "Allgemein",
+        "en-GB": "General"
+      },
+      "sortOrder": 10
+    },
+    {
+      "key": "texts",
+      "label": {
+        "de-DE": "Texte",
+        "en-GB": "Texts"
+      },
+      "sortOrder": 20
+    },
+    {
+      "key": "location",
+      "label": {
+        "de-DE": "Lage & Anreise",
+        "en-GB": "Location & arrival"
+      },
+      "sortOrder": 30
+    },
+    {
+      "key": "equipment",
+      "label": {
+        "de-DE": "Ausstattung & Kapazität",
+        "en-GB": "Facilities & capacity"
+      },
+      "sortOrder": 40
+    },
+    {
+      "key": "details",
+      "label": {
+        "de-DE": "Details",
+        "en-GB": "Details"
+      },
+      "sortOrder": 50
+    },
+    {
+      "key": "suitability",
+      "label": {
+        "de-DE": "Eignung & Saison",
+        "en-GB": "Suitability & season"
+      },
+      "sortOrder": 60
+    },
+    {
+      "key": "prices",
+      "label": {
+        "de-DE": "Preise & Buchung",
+        "en-GB": "Prices & booking"
+      },
+      "sortOrder": 80
+    },
+    {
+      "key": "classification",
+      "label": {
+        "de-DE": "Klassifizierung & Auszeichnungen",
+        "en-GB": "Classification & awards"
+      },
+      "sortOrder": 90
+    }
+  ],
+  "properties": {
+    "accommodation_category": {
+      "id": "01a21000-8800-7c8d-8ef1-5e6a11d2f9d9",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "schemaOrg": "accommodationCategory",
+      "x-odta": "schema:accommodationCategory",
+      "x-ui": {
+        "label": {
+          "de-DE": "Art der Wohneinheit",
+          "en-GB": "Accommodation category"
+        },
+        "group": "general",
+        "widget": "text"
+      }
+    },
+    "event_attendance_mode": {
+      "id": "01a21000-8800-7c00-b79e-c136a778d494",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "enum": [
+        "MixedEventAttendanceMode",
+        "OnlineEventAttendanceMode",
+        "OfflineEventAttendanceMode"
+      ],
+      "schemaOrg": "eventAttendanceMode",
+      "x-odta": "schema:eventAttendanceMode",
+      "x-ui": {
+        "label": {
+          "de-DE": "Teilnahmeform",
+          "en-GB": "Attendance mode"
+        },
+        "group": "general",
+        "widget": "select",
+        "enumLabels": {
+          "MixedEventAttendanceMode": {
+            "de-DE": "Vor Ort und online",
+            "en-GB": "Mixed event attendance mode"
+          },
+          "OnlineEventAttendanceMode": {
+            "de-DE": "Online",
+            "en-GB": "Online event attendance mode"
+          },
+          "OfflineEventAttendanceMode": {
+            "de-DE": "Vor Ort",
+            "en-GB": "Offline event attendance mode"
+          }
+        }
+      }
+    },
+    "event_status": {
+      "id": "01a21000-8800-7069-bc7e-9e13e71b5d9d",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "enum": [
+        "EventCancelled",
+        "EventScheduled",
+        "EventMovedOnline",
+        "EventRescheduled",
+        "EventPostponed"
+      ],
+      "schemaOrg": "eventStatus",
+      "x-odta": "schema:eventStatus",
+      "x-ui": {
+        "label": {
+          "de-DE": "Status",
+          "en-GB": "Event status"
+        },
+        "group": "general",
+        "widget": "select",
+        "enumLabels": {
+          "EventCancelled": {
+            "de-DE": "Abgesagt",
+            "en-GB": "Event cancelled"
+          },
+          "EventScheduled": {
+            "de-DE": "Findet statt",
+            "en-GB": "Event scheduled"
+          },
+          "EventMovedOnline": {
+            "de-DE": "Online verlegt",
+            "en-GB": "Event moved online"
+          },
+          "EventRescheduled": {
+            "de-DE": "Neuer Termin",
+            "en-GB": "Event rescheduled"
+          },
+          "EventPostponed": {
+            "de-DE": "Verschoben (Termin offen)",
+            "en-GB": "Event postponed"
+          }
+        }
+      }
+    },
+    "alternate_name": {
+      "id": "01a21000-8800-74b7-a7af-bae374e64e0f",
+      "kind": "attribute",
+      "isRepeatable": true,
+      "schemaOrg": "alternateName",
+      "x-odta": "schema:alternateName",
+      "x-ui": {
+        "label": {
+          "de-DE": "Weitere Namen",
+          "en-GB": "Alternate names"
+        },
+        "group": "general",
+        "widget": "text"
+      }
+    },
+    "valid_in": {
+      "id": "01a21000-8800-7a19-a901-c8ad3c7c5d2f",
+      "kind": "attribute",
+      "isRepeatable": true,
+      "schemaOrg": "validIn",
+      "x-odta": "schema:validIn",
+      "x-ui": {
+        "label": {
+          "de-DE": "Gültig in",
+          "en-GB": "Valid in"
+        },
+        "group": "general",
+        "widget": "text"
+      }
+    },
+    "activity": {
+      "id": "01a21000-8800-71bb-83c3-7cf97b06ce11",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "enum": [
+        "Climbing",
+        "IceClimbing",
+        "Snowshoeing",
+        "SkiingAndSnowboarding",
+        "SkiTouring",
+        "EnteringOffTheBeatenPath",
+        "HarnessedVehicle",
+        "MotorVehicle",
+        "CampingVehicle",
+        "WatercraftsMotorized",
+        "Camping",
+        "CampingBivouac",
+        "Fire",
+        "BaseJumping",
+        "Ballooning",
+        "DroneOrModelPlane",
+        "PanoramicFlights",
+        "Paragliding",
+        "Gliders",
+        "UltralightPilot",
+        "AirSport",
+        "TobogganingSledging",
+        "WinterSport",
+        "Fishing",
+        "BathingAnimals",
+        "Diving",
+        "WaterSportsWithSwimmingAids",
+        "WatercraftsWithoutMotor",
+        "WaterSport",
+        "CollectingPlants",
+        "Noise",
+        "GoingToTheToilet",
+        "DisposingOfWaste",
+        "Dogs",
+        "DogsWithLeash",
+        "FeedingAnimals",
+        "Smoking",
+        "MushroomCollecting",
+        "CollectingMineralsFossils",
+        "CuttingOrInjuringTrees",
+        "PhotographingFilming",
+        "EnteringTheArea",
+        "HorseRidingActivity",
+        "CyclingActivity",
+        "CrossCountrySkiingActivity",
+        "SwimmingActivity"
+      ],
+      "x-odta": "odta:activity",
+      "x-ui": {
+        "label": {
+          "de-DE": "Aktivitäten",
+          "en-GB": "Activities"
+        },
+        "group": "general",
+        "widget": "multiselect",
+        "enumLabels": {
+          "Climbing": {
+            "de-DE": "Klettern",
+            "en-GB": "Climbing"
+          },
+          "IceClimbing": {
+            "de-DE": "Eisklettern",
+            "en-GB": "Ice climbing"
+          },
+          "Snowshoeing": {
+            "de-DE": "Schneeschuhwandern",
+            "en-GB": "Snowshoeing"
+          },
+          "SkiingAndSnowboarding": {
+            "de-DE": "Skifahren und Snowboarden",
+            "en-GB": "Skiing and Snowboarding"
+          },
+          "SkiTouring": {
+            "de-DE": "Skitouren",
+            "en-GB": "Ski touring"
+          },
+          "EnteringOffTheBeatenPath": {
+            "de-DE": "Betreten abseits der Wege",
+            "en-GB": "Entering off the beaten path"
+          },
+          "HarnessedVehicle": {
+            "de-DE": "Gespannfahrzeuge",
+            "en-GB": "Harnessed vehicles"
+          },
+          "MotorVehicle": {
+            "de-DE": "Kraftfahrzeuge",
+            "en-GB": "Motor vehicle usage"
+          },
+          "CampingVehicle": {
+            "de-DE": "Wohnmobil, Wohnwagen",
+            "en-GB": "Camping (vehicle/trailer)"
+          },
+          "WatercraftsMotorized": {
+            "de-DE": "Motorisierte Wasserfahrzeuge",
+            "en-GB": "Motorized watercrafts usage"
+          },
+          "Camping": {
+            "de-DE": "Zelten",
+            "en-GB": "Camping"
+          },
+          "CampingBivouac": {
+            "de-DE": "Biwakieren",
+            "en-GB": "Camping/Bivouac"
+          },
+          "Fire": {
+            "de-DE": "Feuer machen",
+            "en-GB": "Burning a fire"
+          },
+          "BaseJumping": {
+            "de-DE": "Basejumping",
+            "en-GB": "Base jumping"
+          },
+          "Ballooning": {
+            "de-DE": "Ballonfahren",
+            "en-GB": "Ballooning"
+          },
+          "DroneOrModelPlane": {
+            "de-DE": "Drohnen, Modellflugzeuge",
+            "en-GB": "Drones/model planes"
+          },
+          "PanoramicFlights": {
+            "de-DE": "Rundflüge",
+            "en-GB": "Panoramic flights"
+          },
+          "Paragliding": {
+            "de-DE": "Gleitschirmfliegen",
+            "en-GB": "Paragliding"
+          },
+          "Gliders": {
+            "de-DE": "Segelfliegen",
+            "en-GB": "Gliders"
+          },
+          "UltralightPilot": {
+            "de-DE": "Ultraleichtfliegen",
+            "en-GB": "Ultralight pilots"
+          },
+          "AirSport": {
+            "de-DE": "Luftsport (Start und Landung)",
+            "en-GB": "Air sport (starting and landing)"
+          },
+          "TobogganingSledging": {
+            "de-DE": "Rodeln",
+            "en-GB": "Tobogganing/sledging"
+          },
+          "WinterSport": {
+            "de-DE": "Wintersport",
+            "en-GB": "Winter sport"
+          },
+          "Fishing": {
+            "de-DE": "Angeln",
+            "en-GB": "Fishing"
+          },
+          "BathingAnimals": {
+            "de-DE": "Tiere baden lassen",
+            "en-GB": "Bathing animals"
+          },
+          "Diving": {
+            "de-DE": "Tauchen",
+            "en-GB": "Diving"
+          },
+          "WaterSportsWithSwimmingAids": {
+            "de-DE": "Wassersport mit Schwimmhilfen",
+            "en-GB": "Water sports with swimming aids"
+          },
+          "WatercraftsWithoutMotor": {
+            "de-DE": "Wasserfahrzeuge ohne Motor",
+            "en-GB": "Watercrafts (without motor) usage"
+          },
+          "WaterSport": {
+            "de-DE": "Wassersport",
+            "en-GB": "Water sport"
+          },
+          "CollectingPlants": {
+            "de-DE": "Pflanzen sammeln",
+            "en-GB": "Collecting plants"
+          },
+          "Noise": {
+            "de-DE": "Lärm (Musikgeräte)",
+            "en-GB": "Making noise (tape recorders, players)"
+          },
+          "GoingToTheToilet": {
+            "de-DE": "Notdurft im Gelände",
+            "en-GB": "Going to the toilet in the area"
+          },
+          "DisposingOfWaste": {
+            "de-DE": "Abfall entsorgen",
+            "en-GB": "Disposing of waste"
+          },
+          "Dogs": {
+            "de-DE": "Hunde mitführen",
+            "en-GB": "Bringing dogs"
+          },
+          "DogsWithLeash": {
+            "de-DE": "Hunde an der Leine",
+            "en-GB": "Bringing dogs with leash"
+          },
+          "FeedingAnimals": {
+            "de-DE": "Tiere füttern",
+            "en-GB": "Feeding animals"
+          },
+          "Smoking": {
+            "de-DE": "Rauchen",
+            "en-GB": "Smoking"
+          },
+          "MushroomCollecting": {
+            "de-DE": "Pilze sammeln",
+            "en-GB": "Mushroom collecting"
+          },
+          "CollectingMineralsFossils": {
+            "de-DE": "Mineralien, Fossilien sammeln",
+            "en-GB": "Collecting minerals/fossils"
+          },
+          "CuttingOrInjuringTrees": {
+            "de-DE": "Bäume fällen oder beschädigen",
+            "en-GB": "Cutting or injuring trees"
+          },
+          "PhotographingFilming": {
+            "de-DE": "Fotografieren, Filmen",
+            "en-GB": "Photographing/filming"
+          },
+          "EnteringTheArea": {
+            "de-DE": "Betreten des Gebiets",
+            "en-GB": "Entering the area"
+          },
+          "HorseRidingActivity": {
+            "de-DE": "Reiten",
+            "en-GB": "Horse riding"
+          },
+          "CyclingActivity": {
+            "de-DE": "Radfahren",
+            "en-GB": "Cycling"
+          },
+          "CrossCountrySkiingActivity": {
+            "de-DE": "Langlaufen",
+            "en-GB": "Cross-country skiing"
+          },
+          "SwimmingActivity": {
+            "de-DE": "Schwimmen",
+            "en-GB": "Swimming"
+          }
+        }
+      }
+    },
+    "activity_place": {
+      "id": "01a21000-8800-77b8-b81b-e9df6aceb0c1",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "enum": [
+        "TotalArea",
+        "OfficiallyPublicDedicatedPlace",
+        "DesignatedPlace",
+        "UnpavedAgriculturalForestryRoad"
+      ],
+      "x-odta": "odta:activityPlace",
+      "x-ui": {
+        "label": {
+          "de-DE": "Gilt für",
+          "en-GB": "Applies to"
+        },
+        "group": "general",
+        "widget": "select",
+        "enumLabels": {
+          "TotalArea": {
+            "de-DE": "Gesamtes Gebiet",
+            "en-GB": "Total area of the territory"
+          },
+          "OfficiallyPublicDedicatedPlace": {
+            "de-DE": "Öffentlich gewidmete Straßen und Plätze",
+            "en-GB": "Officially public dedicated streets/places"
+          },
+          "DesignatedPlace": {
+            "de-DE": "Ausgewiesene Wege und Plätze",
+            "en-GB": "Designated paths/places"
+          },
+          "UnpavedAgriculturalForestryRoad": {
+            "de-DE": "Unbefestigte Land- und Forstwege",
+            "en-GB": "Unpaved agricultural and forestry roads"
+          }
+        }
+      }
+    },
+    "activity_permission": {
+      "id": "01a21000-8800-7e17-b6a5-9764e8bc03cc",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "enum": [
+        "Allowed",
+        "Forbidden",
+        "AllowedWithOfficialPermissionOnly",
+        "AllowedWithOwnerPermissionOnly",
+        "Discouraged"
+      ],
+      "x-odta": "odta:activityPermission",
+      "x-ui": {
+        "label": {
+          "de-DE": "Regelung",
+          "en-GB": "Permission"
+        },
+        "group": "general",
+        "widget": "select",
+        "enumLabels": {
+          "Allowed": {
+            "de-DE": "Erlaubt",
+            "en-GB": "Allowed"
+          },
+          "Forbidden": {
+            "de-DE": "Verboten",
+            "en-GB": "Forbidden"
+          },
+          "AllowedWithOfficialPermissionOnly": {
+            "de-DE": "Nur mit behördlicher Genehmigung",
+            "en-GB": "Allowed with official permission only"
+          },
+          "AllowedWithOwnerPermissionOnly": {
+            "de-DE": "Nur mit Erlaubnis des Eigentümers",
+            "en-GB": "Allowed with owner permission only"
+          },
+          "Discouraged": {
+            "de-DE": "Unerwünscht",
+            "en-GB": "Discouraged"
+          }
+        }
+      }
+    },
+    "weather_condition": {
+      "id": "01a21000-8800-7e35-b179-60138a7ba537",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "enum": [
+        "Snow",
+        "Ice",
+        "Rain",
+        "Wetness",
+        "Fog",
+        "Sunshine",
+        "Dryness",
+        "Storm"
+      ],
+      "x-odta": "odta:weatherCondition",
+      "x-ui": {
+        "label": {
+          "de-DE": "Bei Wetterlage",
+          "en-GB": "Weather condition"
+        },
+        "group": "general",
+        "widget": "select",
+        "enumLabels": {
+          "Snow": {
+            "de-DE": "Schnee",
+            "en-GB": "Snow"
+          },
+          "Ice": {
+            "de-DE": "Eis",
+            "en-GB": "Ice"
+          },
+          "Rain": {
+            "de-DE": "Regen",
+            "en-GB": "Rain"
+          },
+          "Wetness": {
+            "de-DE": "Nässe",
+            "en-GB": "Wetness"
+          },
+          "Fog": {
+            "de-DE": "Nebel",
+            "en-GB": "Fog"
+          },
+          "Sunshine": {
+            "de-DE": "Sonnenschein",
+            "en-GB": "Sunshine"
+          },
+          "Dryness": {
+            "de-DE": "Trockenheit",
+            "en-GB": "Dryness"
+          },
+          "Storm": {
+            "de-DE": "Sturm",
+            "en-GB": "Storm"
+          }
+        }
+      }
+    },
+    "season": {
+      "id": "01a21000-8800-7c22-b3f5-01c1518560a5",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "enum": [
+        "WholeYear",
+        "SpringSeason",
+        "SummerSeason",
+        "AutumnSeason",
+        "WinterSeason"
+      ],
+      "x-odta": "odta:season",
+      "x-ui": {
+        "label": {
+          "de-DE": "Jahreszeit",
+          "en-GB": "Season"
+        },
+        "group": "general",
+        "widget": "select",
+        "enumLabels": {
+          "WholeYear": {
+            "de-DE": "Ganzjährig",
+            "en-GB": "Whole Year"
+          },
+          "SpringSeason": {
+            "de-DE": "Frühling",
+            "en-GB": "Spring season"
+          },
+          "SummerSeason": {
+            "de-DE": "Sommer",
+            "en-GB": "Summer season"
+          },
+          "AutumnSeason": {
+            "de-DE": "Herbst",
+            "en-GB": "Autumn season"
+          },
+          "WinterSeason": {
+            "de-DE": "Winter",
+            "en-GB": "Winter season"
+          }
+        }
+      }
+    },
+    "time_of_day": {
+      "id": "01a21000-8800-7b85-8f7e-0b560e07b94e",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "enum": [
+        "Daytime",
+        "Nighttime",
+        "DuskDawn"
+      ],
+      "x-odta": "odta:timeOfDay",
+      "x-ui": {
+        "label": {
+          "de-DE": "Tageszeit",
+          "en-GB": "Time of day"
+        },
+        "group": "general",
+        "widget": "multiselect",
+        "enumLabels": {
+          "Daytime": {
+            "de-DE": "Tagsüber",
+            "en-GB": "Daytime"
+          },
+          "Nighttime": {
+            "de-DE": "Nachts",
+            "en-GB": "Nighttime"
+          },
+          "DuskDawn": {
+            "de-DE": "Dämmerung",
+            "en-GB": "Dusk/Dawn"
+          }
+        }
+      }
+    },
+    "minimum_path_width": {
+      "id": "01a21000-8800-7800-b6e7-4c20c5c8f327",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "m",
+      "x-odta": "odta:minimumPathWidth",
+      "x-ui": {
+        "label": {
+          "de-DE": "Mindestwegbreite",
+          "en-GB": "Minimum path width"
+        },
+        "group": "general",
+        "widget": "decimal"
+      }
+    },
+    "comment": {
+      "id": "01a21000-8800-7140-9f4f-82bc04f3256e",
+      "kind": "text",
+      "isRepeatable": false,
+      "schemaOrg": "comment.text",
+      "x-odta": "schema:comment/schema:text",
+      "x-ui": {
+        "label": {
+          "de-DE": "Hinweis",
+          "en-GB": "Comment"
+        },
+        "group": "general",
+        "widget": "i18n-text"
+      }
+    },
+    "legislation_code_number": {
+      "id": "01a21000-8800-7361-af00-69320eed9eee",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "x-odta": "odta:legislationCodeNumber",
+      "x-ui": {
+        "label": {
+          "de-DE": "Fundstelle",
+          "en-GB": "Code number"
+        },
+        "group": "general",
+        "widget": "text"
+      }
+    },
+    "legislation_law_number": {
+      "id": "01a21000-8800-771e-b26e-90b4783b7a06",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "x-odta": "odta:legislationLawNumber",
+      "x-ui": {
+        "label": {
+          "de-DE": "Gesetzesnummer",
+          "en-GB": "Law number"
+        },
+        "group": "general",
+        "widget": "text"
+      }
+    },
+    "legislation_type": {
+      "id": "01a21000-8800-7e09-9a28-95867dff48de",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "schemaOrg": "legislationType",
+      "x-odta": "schema:legislationType",
+      "x-ui": {
+        "label": {
+          "de-DE": "Art der Rechtsgrundlage",
+          "en-GB": "Legislation type"
+        },
+        "group": "general",
+        "widget": "text"
+      }
+    },
+    "jurisdiction_region": {
+      "id": "01a21000-8800-7f81-b86c-6671a33bf53e",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "schemaOrg": "legislationJurisdiction.address.addressRegion",
+      "x-odta": "schema:legislationJurisdiction/schema:address/schema:addressRegion",
+      "x-ui": {
+        "label": {
+          "de-DE": "Geltungsbereich (Region)",
+          "en-GB": "Jurisdiction (region)"
+        },
+        "group": "general",
+        "widget": "text"
+      }
+    },
+    "jurisdiction_country": {
+      "id": "01a21000-8800-7462-90ed-f57d4c73da5c",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "schemaOrg": "legislationJurisdiction.address.addressCountry",
+      "x-odta": "schema:legislationJurisdiction/schema:address/schema:addressCountry",
+      "x-ui": {
+        "label": {
+          "de-DE": "Geltungsbereich (Land)",
+          "en-GB": "Jurisdiction (country)"
+        },
+        "group": "general",
+        "widget": "text"
+      }
+    },
+    "slogan": {
+      "id": "01a21000-8800-7cd6-9a88-02c398a928b8",
+      "kind": "text",
+      "isRepeatable": false,
+      "schemaOrg": "slogan",
+      "x-odta": "schema:slogan",
+      "x-ui": {
+        "label": {
+          "de-DE": "Slogan",
+          "en-GB": "Slogan"
+        },
+        "group": "texts",
+        "widget": "i18n-text"
+      }
+    },
+    "distance_down_town": {
+      "id": "01a21000-8800-70c8-9ca8-70bd06b16fbf",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "km",
+      "x-odta": "odta:nearBy[schema:valueReference=odta:DownTown]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Entfernung zum Stadtzentrum",
+          "en-GB": "Distance to town centre"
+        },
+        "group": "location",
+        "widget": "decimal"
+      }
+    },
+    "distance_nearest_airport": {
+      "id": "01a21000-8800-7d29-a508-a5d9c72238cf",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "km",
+      "x-odta": "odta:nearBy[schema:valueReference=odta:NearestAirport]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Entfernung zum nächsten Flughafen",
+          "en-GB": "Distance to nearest airport"
+        },
+        "group": "location",
+        "widget": "decimal"
+      }
+    },
+    "distance_nearest_bus_parking_lot": {
+      "id": "01a21000-8800-76bf-b890-9d0abe654864",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "km",
+      "x-odta": "odta:nearBy[schema:valueReference=odta:NearestBusParkingLot]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Entfernung zum nächsten Busparkplatz",
+          "en-GB": "Distance to nearest bus parking"
+        },
+        "group": "location",
+        "widget": "decimal"
+      }
+    },
+    "distance_nearest_free_parking_space": {
+      "id": "01a21000-8800-736b-a3a9-7bede1779b24",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "km",
+      "x-odta": "odta:nearBy[schema:valueReference=odta:NearestFreeParkingSpace]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Entfernung zum nächsten kostenlosen Parkplatz",
+          "en-GB": "Distance to nearest free parking"
+        },
+        "group": "location",
+        "widget": "decimal"
+      }
+    },
+    "distance_nearest_main_train_station": {
+      "id": "01a21000-8800-71ab-a61b-0b0e1bd93c59",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "km",
+      "x-odta": "odta:nearBy[schema:valueReference=odta:NearestMainTrainStation]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Entfernung zum nächsten Hauptbahnhof",
+          "en-GB": "Distance to nearest main train station"
+        },
+        "group": "location",
+        "widget": "decimal"
+      }
+    },
+    "distance_nearest_public_parking_space": {
+      "id": "01a21000-8800-73f5-9f2d-6c12bd316bbe",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "km",
+      "x-odta": "odta:nearBy[schema:valueReference=odta:NearestPublicParkingSpace]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Entfernung zum nächsten öffentlichen Parkplatz",
+          "en-GB": "Distance to nearest public parking"
+        },
+        "group": "location",
+        "widget": "decimal"
+      }
+    },
+    "distance_nearest_public_transport_infrastructure": {
+      "id": "01a21000-8800-7ea1-9992-7e498ed76015",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "km",
+      "x-odta": "odta:nearBy[schema:valueReference=odta:NearestPublicTransportInfrastructure]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Entfernung zur nächsten ÖPNV-Haltestelle",
+          "en-GB": "Distance to nearest public transport stop"
+        },
+        "group": "location",
+        "widget": "decimal"
+      }
+    },
+    "beds_double_bed": {
+      "id": "01a21000-8800-7c8e-9ba5-6198839a9e8c",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:bed[schema:typeOfBed=odta:DoubleBed]/schema:numberOfBeds",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Doppelbetten",
+          "en-GB": "Number of double beds"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "beds_king_size_bed": {
+      "id": "01a21000-8800-77e0-a3d9-34c81bf243b9",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:bed[schema:typeOfBed=odta:KingSizeBed]/schema:numberOfBeds",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Kingsize-Betten",
+          "en-GB": "Number of king-size beds"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "beds_queen_size_bed": {
+      "id": "01a21000-8800-759e-9a78-ffb5ef4412d3",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:bed[schema:typeOfBed=odta:QueenSizeBed]/schema:numberOfBeds",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Queensize-Betten",
+          "en-GB": "Number of queen-size beds"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "beds_single_bed": {
+      "id": "01a21000-8800-7111-a63d-14a644df60be",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:bed[schema:typeOfBed=odta:SingleBed]/schema:numberOfBeds",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Einzelbetten",
+          "en-GB": "Number of single beds"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "beds_twin_bed": {
+      "id": "01a21000-8800-730f-82d8-68d86275e9e9",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:bed[schema:typeOfBed=odta:TwinBed]/schema:numberOfBeds",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Twin-Betten",
+          "en-GB": "Number of twin beds"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "beds_full_bed": {
+      "id": "01a21000-8800-7bac-900b-cd005f7d38d0",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:bed[schema:typeOfBed=odta:FullBed]/schema:numberOfBeds",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl französische Betten",
+          "en-GB": "Number of full beds"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "beds_wall_bed": {
+      "id": "01a21000-8800-7d99-b7f5-b1a92f8a8dad",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:bed[schema:typeOfBed=odta:WallBed]/schema:numberOfBeds",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Schrankbetten",
+          "en-GB": "Number of wall beds"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "beds_bunk_bed": {
+      "id": "01a21000-8800-7376-8a5c-9d891aa2d645",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:bed[schema:typeOfBed=odta:BunkBed]/schema:numberOfBeds",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Etagenbetten",
+          "en-GB": "Number of bunk beds"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "floor_size": {
+      "id": "01a21000-8800-7d57-95f1-1b7fa943f068",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "m²",
+      "schemaOrg": "floorSize.value",
+      "x-odta": "schema:floorSize/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Fläche",
+          "en-GB": "Floor size"
+        },
+        "group": "equipment",
+        "widget": "decimal"
+      }
+    },
+    "floor_level": {
+      "id": "01a21000-8800-742a-8e32-dfcccd74c31c",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "schemaOrg": "floorLevel",
+      "x-odta": "schema:floorLevel",
+      "x-ui": {
+        "label": {
+          "de-DE": "Etage",
+          "en-GB": "Floor level"
+        },
+        "group": "equipment",
+        "widget": "text"
+      }
+    },
+    "room_count": {
+      "id": "01a21000-8800-7b1d-825a-714c3a0d2524",
+      "kind": "number",
+      "isRepeatable": false,
+      "schemaOrg": "numberOfRooms",
+      "x-odta": "schema:numberOfRooms",
+      "x-ui": {
+        "label": {
+          "de-DE": "Zimmeranzahl",
+          "en-GB": "Number of rooms"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "full_bathroom_count": {
+      "id": "01a21000-8800-727e-b269-d52267562dac",
+      "kind": "number",
+      "isRepeatable": false,
+      "schemaOrg": "numberOfFullBathrooms",
+      "x-odta": "schema:numberOfFullBathrooms",
+      "x-ui": {
+        "label": {
+          "de-DE": "Vollbäder",
+          "en-GB": "Full bathrooms"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "bathroom_count": {
+      "id": "01a21000-8800-7844-b2d4-2305515e8b06",
+      "kind": "number",
+      "isRepeatable": false,
+      "schemaOrg": "numberOfBathroomsTotal",
+      "x-odta": "schema:numberOfBathroomsTotal",
+      "x-ui": {
+        "label": {
+          "de-DE": "Badezimmer",
+          "en-GB": "Bathrooms"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "bedroom_count": {
+      "id": "01a21000-8800-7bdf-b78f-f87b482d3a1b",
+      "kind": "number",
+      "isRepeatable": false,
+      "schemaOrg": "numberOfBedrooms",
+      "x-odta": "schema:numberOfBedrooms",
+      "x-ui": {
+        "label": {
+          "de-DE": "Schlafzimmer",
+          "en-GB": "Bedrooms"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "partial_bathroom_count": {
+      "id": "01a21000-8800-7022-9692-ff7ead6401c7",
+      "kind": "number",
+      "isRepeatable": false,
+      "schemaOrg": "numberOfPartialBathrooms",
+      "x-odta": "schema:numberOfPartialBathrooms",
+      "x-ui": {
+        "label": {
+          "de-DE": "Gäste-WCs",
+          "en-GB": "Partial bathrooms"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "capacity_boardroom_seating": {
+      "id": "01a21000-8800-799b-a653-4d0c88427dbc",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "odta:layoutSpecification[odta:layout=odta:BoardroomSeating]/schema:maximumAttendeeCapacity",
+      "x-ui": {
+        "label": {
+          "de-DE": "Kapazität Blockbestuhlung",
+          "en-GB": "Capacity: Boardroom seating"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "capacity_classroom_seating": {
+      "id": "01a21000-8800-7b08-9974-1074e3c1e1f1",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "odta:layoutSpecification[odta:layout=odta:ClassroomSeating]/schema:maximumAttendeeCapacity",
+      "x-ui": {
+        "label": {
+          "de-DE": "Kapazität Parlamentarische Bestuhlung",
+          "en-GB": "Capacity: Classroom seating"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "capacity_herringbone_seating": {
+      "id": "01a21000-8800-769c-8402-29a5895e5203",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "odta:layoutSpecification[odta:layout=odta:HerringboneSeating]/schema:maximumAttendeeCapacity",
+      "x-ui": {
+        "label": {
+          "de-DE": "Kapazität Fischgrätbestuhlung",
+          "en-GB": "Capacity: Herringbone seating"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "capacity_hollow_square_seating": {
+      "id": "01a21000-8800-72e2-b2fd-6c56a74fe304",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "odta:layoutSpecification[odta:layout=odta:HollowSquareSeating]/schema:maximumAttendeeCapacity",
+      "x-ui": {
+        "label": {
+          "de-DE": "Kapazität Karreebestuhlung",
+          "en-GB": "Capacity: Hollow square seating"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "capacity_round_table_seating": {
+      "id": "01a21000-8800-7e53-8ee3-03710f8b1730",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "odta:layoutSpecification[odta:layout=odta:RoundTableSeating]/schema:maximumAttendeeCapacity",
+      "x-ui": {
+        "label": {
+          "de-DE": "Kapazität Bankett (runde Tische)",
+          "en-GB": "Capacity: Banquet, Round table seating"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "capacity_standing_reception": {
+      "id": "01a21000-8800-7b54-8bc9-97b49fb37f67",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "odta:layoutSpecification[odta:layout=odta:StandingReception]/schema:maximumAttendeeCapacity",
+      "x-ui": {
+        "label": {
+          "de-DE": "Kapazität Stehempfang",
+          "en-GB": "Capacity: Standing reception, cocktail reception"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "capacity_theater_seating": {
+      "id": "01a21000-8800-76f9-904b-1fbb4348dd4e",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "odta:layoutSpecification[odta:layout=odta:TheaterSeating]/schema:maximumAttendeeCapacity",
+      "x-ui": {
+        "label": {
+          "de-DE": "Kapazität Reihenbestuhlung",
+          "en-GB": "Capacity: Theater seating"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "capacity_u_shape_seating": {
+      "id": "01a21000-8800-7ca1-bdff-ccad25cd5cb7",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "odta:layoutSpecification[odta:layout=odta:UShapeSeating]/schema:maximumAttendeeCapacity",
+      "x-ui": {
+        "label": {
+          "de-DE": "Kapazität U-Form",
+          "en-GB": "Capacity: U-shape seating"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "number_of_areas": {
+      "id": "01a21000-8800-7c76-b5ca-15a28f16a695",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "odta:numberOfAreas",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Bereiche",
+          "en-GB": "Number of areas"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "room_width": {
+      "id": "01a21000-8800-7969-810a-82a896a16dfe",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "m",
+      "schemaOrg": "width.value",
+      "x-odta": "schema:width/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Breite",
+          "en-GB": "Width"
+        },
+        "group": "equipment",
+        "widget": "decimal"
+      }
+    },
+    "room_height": {
+      "id": "01a21000-8800-78ff-99d5-028274e77d0f",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "m",
+      "schemaOrg": "height.value",
+      "x-odta": "schema:height/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Raumhöhe",
+          "en-GB": "Height"
+        },
+        "group": "equipment",
+        "widget": "decimal"
+      }
+    },
+    "room_depth": {
+      "id": "01a21000-8800-7be7-9bd3-e831647e811b",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "m",
+      "schemaOrg": "depth.value",
+      "x-odta": "schema:depth/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Tiefe",
+          "en-GB": "Depth"
+        },
+        "group": "equipment",
+        "widget": "decimal"
+      }
+    },
+    "rooms_single_rooms": {
+      "id": "01a21000-8800-7091-af6f-5df978989122",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:numberOfRooms[schema:valueReference=odta:SingleRooms]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Einzelzimmer",
+          "en-GB": "Number of single rooms"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "rooms_double_rooms": {
+      "id": "01a21000-8800-7e1f-b570-7d3e1b175baf",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:numberOfRooms[schema:valueReference=odta:DoubleRooms]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Doppelzimmer",
+          "en-GB": "Number of double rooms"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "rooms_three_bed_rooms": {
+      "id": "01a21000-8800-760f-815f-058e50fae0c7",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:numberOfRooms[schema:valueReference=odta:ThreeBedRooms]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Dreibettzimmer",
+          "en-GB": "Number of triple rooms"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "rooms_multi_bed_rooms": {
+      "id": "01a21000-8800-7f34-85c9-a0844aedc4aa",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:numberOfRooms[schema:valueReference=odta:MultiBedRooms]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Mehrbettzimmer",
+          "en-GB": "Number of multi-bed rooms"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "rooms_suites": {
+      "id": "01a21000-8800-79b8-9147-9d4b867f4fe9",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:numberOfRooms[schema:valueReference=odta:Suites]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Suiten",
+          "en-GB": "Number of suites"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "rooms_apartments": {
+      "id": "01a21000-8800-7b7c-bd9a-aa7efb0a68b6",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "schema:numberOfRooms[schema:valueReference=odta:Apartments]/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Apartments",
+          "en-GB": "Number of apartments"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "max_attendee_capacity": {
+      "id": "01a21000-8800-7af9-bcdf-0714d28e4dba",
+      "kind": "number",
+      "isRepeatable": false,
+      "schemaOrg": "maximumAttendeeCapacity",
+      "x-odta": "schema:maximumAttendeeCapacity",
+      "x-ui": {
+        "label": {
+          "de-DE": "Maximale Personenzahl",
+          "en-GB": "Maximum attendee capacity"
+        },
+        "group": "equipment",
+        "widget": "number"
+      }
+    },
+    "available_language": {
+      "id": "01a21000-8800-7289-8ce2-6b3509b48609",
+      "kind": "attribute",
+      "isRepeatable": true,
+      "schemaOrg": "availableLanguage",
+      "x-odta": "schema:availableLanguage",
+      "x-ui": {
+        "label": {
+          "de-DE": "Sprachen",
+          "en-GB": "Languages"
+        },
+        "group": "details",
+        "widget": "text"
+      }
+    },
+    "checkin_time": {
+      "id": "01a21000-8800-79c6-a4b7-606f704167dd",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$",
+      "schemaOrg": "checkinTime",
+      "x-odta": "schema:checkinTime",
+      "x-ui": {
+        "label": {
+          "de-DE": "Check-in ab",
+          "en-GB": "Check-in from"
+        },
+        "group": "details",
+        "widget": "text",
+        "helpText": {
+          "de-DE": "hh:mm"
+        }
+      }
+    },
+    "checkout_time": {
+      "id": "01a21000-8800-7ce0-928b-c97e140d63a2",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$",
+      "schemaOrg": "checkoutTime",
+      "x-odta": "schema:checkoutTime",
+      "x-ui": {
+        "label": {
+          "de-DE": "Check-out bis",
+          "en-GB": "Check-out until"
+        },
+        "group": "details",
+        "widget": "text",
+        "helpText": {
+          "de-DE": "hh:mm"
+        }
+      }
+    },
+    "contributor": {
+      "id": "01a21000-8800-79c9-aace-556df377d7b3",
+      "kind": "attribute",
+      "isRepeatable": true,
+      "schemaOrg": "contributor.name",
+      "x-odta": "schema:contributor/schema:name",
+      "x-ui": {
+        "label": {
+          "de-DE": "Mitwirkende",
+          "en-GB": "Contributors"
+        },
+        "group": "details",
+        "widget": "text"
+      }
+    },
+    "in_language": {
+      "id": "01a21000-8800-7522-ae03-81876a83c0b3",
+      "kind": "attribute",
+      "isRepeatable": true,
+      "schemaOrg": "inLanguage",
+      "x-odta": "schema:inLanguage",
+      "x-ui": {
+        "label": {
+          "de-DE": "Sprache der Veranstaltung",
+          "en-GB": "Event language"
+        },
+        "group": "details",
+        "widget": "text"
+      }
+    },
+    "performer": {
+      "id": "01a21000-8800-706f-85c2-cc3bbfe0ff79",
+      "kind": "attribute",
+      "isRepeatable": true,
+      "schemaOrg": "performer.name",
+      "x-odta": "schema:performer/schema:name",
+      "x-ui": {
+        "label": {
+          "de-DE": "Künstler",
+          "en-GB": "Performers"
+        },
+        "group": "details",
+        "widget": "text"
+      }
+    },
+    "sponsor": {
+      "id": "01a21000-8800-7697-975b-0ff47ffcd518",
+      "kind": "attribute",
+      "isRepeatable": true,
+      "schemaOrg": "sponsor.name",
+      "x-odta": "schema:sponsor/schema:name",
+      "x-ui": {
+        "label": {
+          "de-DE": "Sponsoren",
+          "en-GB": "Sponsors"
+        },
+        "group": "details",
+        "widget": "text"
+      }
+    },
+    "serves_cuisine": {
+      "id": "01a21000-8800-7d07-a9b4-a38d49981043",
+      "kind": "text",
+      "isRepeatable": true,
+      "schemaOrg": "servesCuisine",
+      "x-odta": "schema:servesCuisine",
+      "x-ui": {
+        "label": {
+          "de-DE": "Küche",
+          "en-GB": "Cuisine"
+        },
+        "group": "details",
+        "widget": "i18n-text"
+      }
+    },
+    "difficulty": {
+      "id": "01a21000-8800-77cf-83ba-790ebb4466b3",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "enum": [
+        "Easy",
+        "Medium",
+        "Hard"
+      ],
+      "x-odta": "odta:difficulty",
+      "x-ui": {
+        "label": {
+          "de-DE": "Schwierigkeit",
+          "en-GB": "Difficulty"
+        },
+        "group": "details",
+        "widget": "select",
+        "enumLabels": {
+          "Easy": {
+            "de-DE": "Leicht",
+            "en-GB": "Easy"
+          },
+          "Medium": {
+            "de-DE": "Mittelschwer",
+            "en-GB": "Medium"
+          },
+          "Hard": {
+            "de-DE": "Schwer",
+            "en-GB": "Hard"
+          }
+        }
+      }
+    },
+    "downhill_elevation": {
+      "id": "01a21000-8800-7966-aaef-89c6503a55f9",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "m",
+      "x-odta": "odta:downhillElevation/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Höhenmeter Abstieg",
+          "en-GB": "Downhill elevation"
+        },
+        "group": "details",
+        "widget": "number"
+      }
+    },
+    "duration": {
+      "id": "01a21000-8800-74e1-82bd-05506b07abd1",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "min",
+      "x-odta": "odta:estimatedDuration",
+      "x-ui": {
+        "label": {
+          "de-DE": "Dauer",
+          "en-GB": "Duration"
+        },
+        "group": "details",
+        "widget": "number",
+        "helpText": {
+          "de-DE": "In ODTA eine Dauer nach ISO 8601, z. B. PT2H30M"
+        }
+      }
+    },
+    "highest_point": {
+      "id": "01a21000-8800-700e-a5ed-26c5b9886325",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "m",
+      "x-odta": "odta:highestPoint/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Höchster Punkt",
+          "en-GB": "Highest point"
+        },
+        "group": "details",
+        "widget": "number"
+      }
+    },
+    "length": {
+      "id": "01a21000-8800-7ca9-82f1-d84c49e44b34",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "km",
+      "x-odta": "odta:length/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Länge",
+          "en-GB": "Length"
+        },
+        "group": "details",
+        "widget": "decimal"
+      }
+    },
+    "lowest_point": {
+      "id": "01a21000-8800-7851-88ae-e066834ae584",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "m",
+      "x-odta": "odta:lowestPoint/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Tiefster Punkt",
+          "en-GB": "Lowest point"
+        },
+        "group": "details",
+        "widget": "number"
+      }
+    },
+    "recommended_equipment": {
+      "id": "01a21000-8800-7c9f-a9ed-77d548782011",
+      "kind": "text",
+      "isRepeatable": false,
+      "x-odta": "odta:recommendedEquipment",
+      "x-ui": {
+        "label": {
+          "de-DE": "Empfohlene Ausrüstung",
+          "en-GB": "Recommended equipment"
+        },
+        "group": "details",
+        "widget": "i18n-text"
+      }
+    },
+    "uphill_elevation": {
+      "id": "01a21000-8800-7ffd-b4f3-ff4ed84e8f16",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "m",
+      "x-odta": "odta:uphillElevation/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Höhenmeter Aufstieg",
+          "en-GB": "Uphill elevation"
+        },
+        "group": "details",
+        "widget": "number"
+      }
+    },
+    "trail_status": {
+      "id": "01a21000-8800-7057-a4d3-6f63ab5905c8",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "x-odta": "odta:trailStatus/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Wegzustand",
+          "en-GB": "Trail status"
+        },
+        "group": "details",
+        "widget": "text"
+      }
+    },
+    "architect": {
+      "id": "01a21000-8800-7454-ae44-acd2d6394fc6",
+      "kind": "attribute",
+      "isRepeatable": true,
+      "x-odta": "odta:architect/schema:name",
+      "x-ui": {
+        "label": {
+          "de-DE": "Architekten",
+          "en-GB": "Architects"
+        },
+        "group": "details",
+        "widget": "text"
+      }
+    },
+    "architectural_style": {
+      "id": "01a21000-8800-7dda-ae70-6df81ec543c7",
+      "kind": "text",
+      "isRepeatable": false,
+      "x-odta": "odta:architecturalStyle",
+      "x-ui": {
+        "label": {
+          "de-DE": "Baustil",
+          "en-GB": "Architectural style"
+        },
+        "group": "details",
+        "widget": "i18n-text"
+      }
+    },
+    "number_of_levels": {
+      "id": "01a21000-8800-755c-851f-09bb66cff769",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "odta:numberOfLevels",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Ebenen",
+          "en-GB": "Number of levels"
+        },
+        "group": "details",
+        "widget": "number"
+      }
+    },
+    "number_of_stairs": {
+      "id": "01a21000-8800-7058-b02d-e90bd1513bd2",
+      "kind": "number",
+      "isRepeatable": false,
+      "x-odta": "odta:numberOfStairs",
+      "x-ui": {
+        "label": {
+          "de-DE": "Anzahl Stufen",
+          "en-GB": "Number of stairs"
+        },
+        "group": "details",
+        "widget": "number"
+      }
+    },
+    "path_condition": {
+      "id": "01a21000-8800-764f-8394-33d0b897258d",
+      "kind": "text",
+      "isRepeatable": false,
+      "x-odta": "odta:pathCondition",
+      "x-ui": {
+        "label": {
+          "de-DE": "Wegbeschaffenheit",
+          "en-GB": "Path condition"
+        },
+        "group": "details",
+        "widget": "i18n-text"
+      }
+    },
+    "drip_activity": {
+      "id": "01a21000-8800-7774-82bf-4f4ad6a2aef2",
+      "kind": "text",
+      "isRepeatable": false,
+      "x-odta": "odta:dripActivity",
+      "x-ui": {
+        "label": {
+          "de-DE": "Tropfaktivität",
+          "en-GB": "Drip activity"
+        },
+        "group": "details",
+        "widget": "i18n-text"
+      }
+    },
+    "humidity": {
+      "id": "01a21000-8800-79cb-8680-650027b11137",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "%",
+      "x-odta": "odta:humidity/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Luftfeuchtigkeit",
+          "en-GB": "Humidity"
+        },
+        "group": "details",
+        "widget": "decimal"
+      }
+    },
+    "temperature": {
+      "id": "01a21000-8800-70c3-908a-62b2b111222f",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "°C",
+      "x-odta": "odta:temperature/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Temperatur",
+          "en-GB": "Temperature"
+        },
+        "group": "details",
+        "widget": "decimal"
+      }
+    },
+    "path_length": {
+      "id": "01a21000-8800-7727-a6a0-5ef9eed76c50",
+      "kind": "number",
+      "isRepeatable": false,
+      "unit": "m",
+      "x-odta": "odta:pathLength/schema:value",
+      "x-ui": {
+        "label": {
+          "de-DE": "Weglänge",
+          "en-GB": "Path length"
+        },
+        "group": "details",
+        "widget": "number"
+      }
+    },
+    "audience": {
+      "id": "01a21000-8800-799f-bab8-e661f4d9f39a",
+      "kind": "attribute",
+      "isRepeatable": true,
+      "schemaOrg": "audience.audienceType",
+      "x-odta": "schema:audience/schema:audienceType",
+      "x-ui": {
+        "label": {
+          "de-DE": "Zielgruppen",
+          "en-GB": "Audiences"
+        },
+        "group": "suitability",
+        "widget": "text"
+      }
+    },
+    "typical_age_range": {
+      "id": "01a21000-8800-71cc-a687-dad00f564868",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "schemaOrg": "typicalAgeRange",
+      "x-odta": "schema:typicalAgeRange",
+      "x-ui": {
+        "label": {
+          "de-DE": "Altersgruppe",
+          "en-GB": "Typical age range"
+        },
+        "group": "suitability",
+        "widget": "text"
+      }
+    },
+    "tourist_type": {
+      "id": "01a21000-8800-7e25-8821-3de30a891561",
+      "kind": "attribute",
+      "isRepeatable": true,
+      "schemaOrg": "touristType",
+      "x-odta": "schema:touristType",
+      "x-ui": {
+        "label": {
+          "de-DE": "Gästetypen",
+          "en-GB": "Tourist types"
+        },
+        "group": "suitability",
+        "widget": "text"
+      }
+    },
+    "currencies_accepted": {
+      "id": "01a21000-8800-7beb-b7c7-d67f2de81bb5",
+      "kind": "attribute",
+      "isRepeatable": true,
+      "schemaOrg": "currenciesAccepted",
+      "x-odta": "schema:currenciesAccepted",
+      "x-ui": {
+        "label": {
+          "de-DE": "Akzeptierte Währungen",
+          "en-GB": "Currencies accepted"
+        },
+        "group": "prices",
+        "widget": "text",
+        "helpText": {
+          "de-DE": "ISO 4217, z. B. EUR"
+        }
+      }
+    },
+    "price_range": {
+      "id": "01a21000-8800-7f76-9b83-623a77282d99",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "schemaOrg": "priceRange",
+      "x-odta": "schema:priceRange",
+      "x-ui": {
+        "label": {
+          "de-DE": "Preisspanne",
+          "en-GB": "Price range"
+        },
+        "group": "prices",
+        "widget": "text"
+      }
+    },
+    "star_rating": {
+      "id": "01a21000-8800-7b7e-b034-b48307dc3e29",
+      "kind": "number",
+      "isRepeatable": false,
+      "minimum": 0,
+      "maximum": 5,
+      "schemaOrg": "starRating.ratingValue",
+      "x-odta": "schema:starRating/schema:ratingValue",
+      "x-ui": {
+        "label": {
+          "de-DE": "Sterne",
+          "en-GB": "Star rating"
+        },
+        "group": "classification",
+        "widget": "decimal"
+      }
+    },
+    "award": {
+      "id": "01a21000-8800-7c70-a13c-8dfe444be7a2",
+      "kind": "attribute",
+      "isRepeatable": true,
+      "schemaOrg": "award",
+      "x-odta": "schema:award",
+      "x-ui": {
+        "label": {
+          "de-DE": "Auszeichnungen",
+          "en-GB": "Awards"
+        },
+        "group": "classification",
+        "widget": "text"
+      }
+    },
+    "lodging_business_category": {
+      "id": "01a21000-8800-773e-824e-19c13c25a3ce",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "enum": [
+        "Economy",
+        "Midscale",
+        "Upscale",
+        "Luxury"
+      ],
+      "x-odta": "odta:lodgingBusinessCategory",
+      "x-ui": {
+        "label": {
+          "de-DE": "Unterkunftskategorie",
+          "en-GB": "Lodging category"
+        },
+        "group": "classification",
+        "widget": "select",
+        "enumLabels": {
+          "Economy": {
+            "de-DE": "Economy",
+            "en-GB": "Economy"
+          },
+          "Midscale": {
+            "de-DE": "Mittelklasse",
+            "en-GB": "Midscale"
+          },
+          "Upscale": {
+            "de-DE": "Gehobene Klasse",
+            "en-GB": "Upscale"
+          },
+          "Luxury": {
+            "de-DE": "Luxus",
+            "en-GB": "Luxury"
+          }
+        }
+      }
+    },
+    "iucn_category": {
+      "id": "01a21000-8800-7288-8b53-b00fed94d3a2",
+      "kind": "attribute",
+      "isRepeatable": false,
+      "enum": [
+        "IUCN1a",
+        "IUCN1b",
+        "IUCN2",
+        "IUCN3",
+        "IUCN4",
+        "IUCN5",
+        "IUCN6"
+      ],
+      "x-odta": "odta:iucnCategory",
+      "x-ui": {
+        "label": {
+          "de-DE": "IUCN-Kategorie",
+          "en-GB": "IUCN category"
+        },
+        "group": "classification",
+        "widget": "select",
+        "enumLabels": {
+          "IUCN1a": {
+            "de-DE": "IUCN Ia – Strenges Naturreservat",
+            "en-GB": "IUCN 1a"
+          },
+          "IUCN1b": {
+            "de-DE": "IUCN Ib – Wildnisgebiet",
+            "en-GB": "IUCN 1b"
+          },
+          "IUCN2": {
+            "de-DE": "IUCN II – Nationalpark",
+            "en-GB": "IUCN 2"
+          },
+          "IUCN3": {
+            "de-DE": "IUCN III – Naturdenkmal",
+            "en-GB": "IUCN 3"
+          },
+          "IUCN4": {
+            "de-DE": "IUCN IV – Biotop- und Artenschutzgebiet",
+            "en-GB": "IUCN 4"
+          },
+          "IUCN5": {
+            "de-DE": "IUCN V – Geschützte Landschaft",
+            "en-GB": "IUCN 5"
+          },
+          "IUCN6": {
+            "de-DE": "IUCN VI – Ressourcenschutzgebiet",
+            "en-GB": "IUCN 6"
+          }
+        }
+      }
+    }
+  },
+  "categories": [
+    {
+      "id": "01a21000-8800-7fde-a90f-35f0c374e69a",
+      "name": {
+        "de-DE": "Unterkunftsarten",
+        "en-GB": "Kinds of accommodation"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-7245-a317-368bb5b25e25",
+          "name": {
+            "de-DE": "All-Suite-Hotel",
+            "en-GB": "All-Suite-Hotel"
+          },
+          "x-odta": "odta:AllSuiteHotel"
+        },
+        {
+          "id": "01a21000-8800-76ed-91d6-a948c9c07177",
+          "name": {
+            "de-DE": "Apartmenthotel",
+            "en-GB": "Apartment hotel"
+          },
+          "x-odta": "odta:ApartmentHotel"
+        },
+        {
+          "id": "01a21000-8800-7cb2-9a80-d99d26392fe3",
+          "name": {
+            "de-DE": "Bauernhof",
+            "en-GB": "Farm"
+          },
+          "x-odta": "odta:Farm"
+        },
+        {
+          "id": "01a21000-8800-70ad-aa45-ec829e0036be",
+          "name": {
+            "de-DE": "Berghütte",
+            "en-GB": "Mountain hut"
+          },
+          "x-odta": "odta:MountainHut"
+        },
+        {
+          "id": "01a21000-8800-7f3d-a634-1c1d0cd36b97",
+          "name": {
+            "de-DE": "Serviced Apartment",
+            "en-GB": "Serviced apartment"
+          },
+          "x-odta": "odta:ServicedApartment"
+        },
+        {
+          "id": "01a21000-8800-7eed-bdc8-64f9c31602df",
+          "name": {
+            "de-DE": "Ferienhaus",
+            "en-GB": "Holiday home"
+          },
+          "x-odta": "odta:VacationHome"
+        },
+        {
+          "id": "01a21000-8800-75bc-a03a-b2ee53a6f488",
+          "name": {
+            "de-DE": "Ferienwohnung",
+            "en-GB": "Holiday apartment"
+          },
+          "x-odta": "odta:VacationApartment"
+        },
+        {
+          "id": "01a21000-8800-74f7-a302-e0aae1dfe1ce",
+          "name": {
+            "de-DE": "Gasthof",
+            "en-GB": "Inn"
+          },
+          "x-odta": "odta:Inn"
+        },
+        {
+          "id": "01a21000-8800-7edf-a92d-535653b57f23",
+          "name": {
+            "de-DE": "Boardinghouse",
+            "en-GB": "Boarding house"
+          },
+          "x-odta": "odta:BoardingHouse"
+        },
+        {
+          "id": "01a21000-8800-7638-8ea7-c5845b2ea2b3",
+          "name": {
+            "de-DE": "Hotel garni",
+            "en-GB": "Hotel garni"
+          },
+          "x-odta": "odta:HotelGarni"
+        },
+        {
+          "id": "01a21000-8800-73a6-8788-12863da773ef",
+          "name": {
+            "de-DE": "Jugendherberge",
+            "en-GB": "Youth hostel"
+          },
+          "x-odta": "odta:YouthHostel"
+        },
+        {
+          "id": "01a21000-8800-7a99-a4d5-f5e7e152ee15",
+          "name": {
+            "de-DE": "Wellness-Pension",
+            "en-GB": "Wellness pension"
+          },
+          "x-odta": "odta:WellnessPension"
+        },
+        {
+          "id": "01a21000-8800-7acb-9cae-4cba67c9f204",
+          "name": {
+            "de-DE": "Wellnesshotel",
+            "en-GB": "Wellness hotel"
+          },
+          "x-odta": "odta:WellnessHotel"
+        },
+        {
+          "id": "01a21000-8800-70eb-8625-65edbad077e6",
+          "name": {
+            "de-DE": "Sanatorium",
+            "en-GB": "Sanatorium"
+          },
+          "x-odta": "odta:Sanatorium"
+        },
+        {
+          "id": "01a21000-8800-7114-9f48-38369955c046",
+          "name": {
+            "de-DE": "Pension",
+            "en-GB": "Pension"
+          },
+          "x-odta": "odta:Pension"
+        },
+        {
+          "id": "01a21000-8800-7e58-ba16-2a335e180c4f",
+          "name": {
+            "de-DE": "Ferienzimmer",
+            "en-GB": "Holiday room"
+          },
+          "x-odta": "odta:VacationRoom"
+        },
+        {
+          "id": "01a21000-8800-7786-8d30-185ddff91a69",
+          "name": {
+            "de-DE": "Ferienanlage",
+            "en-GB": "Tourist resort"
+          },
+          "x-odta": "odta:TouristResort"
+        },
+        {
+          "id": "01a21000-8800-7779-a116-8c1a80a2208d",
+          "name": {
+            "de-DE": "Gruppenunterkunft",
+            "en-GB": "Group lodging"
+          },
+          "x-odta": "odta:GroupLodging"
+        },
+        {
+          "id": "01a21000-8800-757d-9b36-36036134ca82",
+          "name": {
+            "de-DE": "Wohnmobilstellplatz",
+            "en-GB": "Camper park"
+          },
+          "x-odta": "odta:CamperPark"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-7909-980f-f82b729e1534",
+      "name": {
+        "de-DE": "Veranstaltungsarten",
+        "en-GB": "Kinds of event"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-78fb-b4f3-971ecd05c1eb",
+          "name": {
+            "de-DE": "Tanzveranstaltung",
+            "en-GB": "Dance event"
+          },
+          "schemaOrg": "DanceEvent",
+          "x-odta": "odta:DanceEventEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-7626-8f94-a57c7df165b0",
+              "name": {
+                "de-DE": "Ball",
+                "en-GB": "Ball"
+              },
+              "x-odta": "odta:Ball"
+            },
+            {
+              "id": "01a21000-8800-791d-b16a-8f27e9da87cc",
+              "name": {
+                "de-DE": "Party",
+                "en-GB": "Party"
+              },
+              "x-odta": "odta:Party"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-7236-b0ba-e389a0776311",
+          "name": {
+            "de-DE": "Bildung & Kurse",
+            "en-GB": "Education event"
+          },
+          "schemaOrg": "EducationEvent",
+          "x-odta": "odta:EducationEventEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-725d-83bb-494f44adca46",
+              "name": {
+                "de-DE": "Exkursion",
+                "en-GB": "Excursion"
+              },
+              "x-odta": "odta:Excursion"
+            },
+            {
+              "id": "01a21000-8800-7443-b917-ec45afa43242",
+              "name": {
+                "de-DE": "Seminar",
+                "en-GB": "Seminar"
+              },
+              "x-odta": "odta:Seminar"
+            },
+            {
+              "id": "01a21000-8800-7de2-b7ad-a06dc7354e58",
+              "name": {
+                "de-DE": "Workshop",
+                "en-GB": "Workshop"
+              },
+              "x-odta": "odta:Workshop"
+            },
+            {
+              "id": "01a21000-8800-729d-84e0-fe0dadc2a6c7",
+              "name": {
+                "de-DE": "Bastelkurs",
+                "en-GB": "Crafting course"
+              },
+              "x-odta": "odta:CraftingCourse"
+            },
+            {
+              "id": "01a21000-8800-7b46-9a97-b7fb8560f605",
+              "name": {
+                "de-DE": "Kochkurs",
+                "en-GB": "Cooking class"
+              },
+              "x-odta": "odta:CookingClass"
+            },
+            {
+              "id": "01a21000-8800-76d5-9d4e-0654de32bd06",
+              "name": {
+                "de-DE": "Sportkurs",
+                "en-GB": "Sports course"
+              },
+              "x-odta": "odta:SportsCourse"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-7120-8c15-0619b5f9f578",
+          "name": {
+            "de-DE": "Konferenz",
+            "en-GB": "Conference"
+          },
+          "x-odta": "odta:Conference"
+        },
+        {
+          "id": "01a21000-8800-7910-b9b2-7584d461ad28",
+          "name": {
+            "de-DE": "Kongress",
+            "en-GB": "Congress"
+          },
+          "x-odta": "odta:Congress"
+        },
+        {
+          "id": "01a21000-8800-7bde-931d-c57b11a35b94",
+          "name": {
+            "de-DE": "Tagung",
+            "en-GB": "Convention"
+          },
+          "x-odta": "odta:Convention"
+        },
+        {
+          "id": "01a21000-8800-773d-9cfb-0b58bc3619ad",
+          "name": {
+            "de-DE": "Open Air",
+            "en-GB": "Open air"
+          },
+          "x-odta": "odta:OpenAir"
+        },
+        {
+          "id": "01a21000-8800-718c-8a30-731e7ef670cd",
+          "name": {
+            "de-DE": "Ausstellung & Messe",
+            "en-GB": "Exhibition event"
+          },
+          "schemaOrg": "ExhibitionEvent",
+          "x-odta": "odta:ExhibitionEventEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-7add-b112-0685398d9d32",
+              "name": {
+                "de-DE": "Verbrauchermesse",
+                "en-GB": "Consumer fair"
+              },
+              "x-odta": "odta:ConsumerFair"
+            },
+            {
+              "id": "01a21000-8800-7c0e-a430-017f880bbe44",
+              "name": {
+                "de-DE": "Ausstellungseröffnung",
+                "en-GB": "Exhibition opening ceremony"
+              },
+              "x-odta": "odta:ExhibitionOpening"
+            },
+            {
+              "id": "01a21000-8800-786d-9725-02fb5271ac3d",
+              "name": {
+                "de-DE": "Messe",
+                "en-GB": "Fair"
+              },
+              "x-odta": "odta:Fair"
+            },
+            {
+              "id": "01a21000-8800-7f1f-8416-d25c9592ba07",
+              "name": {
+                "de-DE": "Dauerausstellung",
+                "en-GB": "Permanent exhibition"
+              },
+              "x-odta": "odta:PermanentExhibition"
+            },
+            {
+              "id": "01a21000-8800-779b-8967-9d78316c1bf2",
+              "name": {
+                "de-DE": "Sonderausstellung",
+                "en-GB": "Temporary exhibition"
+              },
+              "x-odta": "odta:TemporaryExhibition"
+            },
+            {
+              "id": "01a21000-8800-7ad3-8c89-af2967399bdb",
+              "name": {
+                "de-DE": "Fachmesse",
+                "en-GB": "Trade fair"
+              },
+              "x-odta": "odta:TradeFair"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-7056-8c07-4c8790e50f9e",
+          "name": {
+            "de-DE": "Fest & Festival",
+            "en-GB": "Festival"
+          },
+          "schemaOrg": "Festival",
+          "x-odta": "odta:FestivalEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-760a-915d-0e8e3606a832",
+              "name": {
+                "de-DE": "Schützenfest",
+                "en-GB": "Schützenfest"
+              },
+              "x-odta": "odta:Schützenfest"
+            },
+            {
+              "id": "01a21000-8800-70eb-80fb-5b9ec76bdcbd",
+              "name": {
+                "de-DE": "Bierfest",
+                "en-GB": "Beer festival"
+              },
+              "x-odta": "odta:BeerFestival"
+            },
+            {
+              "id": "01a21000-8800-7bfd-a8ef-30f200819071",
+              "name": {
+                "de-DE": "Karnevalsumzug",
+                "en-GB": "Carnival parade"
+              },
+              "x-odta": "odta:CarnivalParade"
+            },
+            {
+              "id": "01a21000-8800-7d95-bb74-ab60f383cace",
+              "name": {
+                "de-DE": "Karnevalssitzung",
+                "en-GB": "Carnival session"
+              },
+              "x-odta": "odta:CarnivalSession"
+            },
+            {
+              "id": "01a21000-8800-7060-ae3a-47dc38d0999e",
+              "name": {
+                "de-DE": "Stadtfest",
+                "en-GB": "City festival"
+              },
+              "x-odta": "odta:CityFestival"
+            },
+            {
+              "id": "01a21000-8800-79bb-9897-773e6618ae62",
+              "name": {
+                "de-DE": "Lichterfest",
+                "en-GB": "Festival of lights"
+              },
+              "x-odta": "odta:FestivalOfLights"
+            },
+            {
+              "id": "01a21000-8800-7873-9a28-75ab300fa669",
+              "name": {
+                "de-DE": "Feuerwerk",
+                "en-GB": "Firework"
+              },
+              "x-odta": "odta:Fireworks"
+            },
+            {
+              "id": "01a21000-8800-72ad-b2ee-61ca5a31d4e3",
+              "name": {
+                "de-DE": "Volksfest",
+                "en-GB": "Funfair"
+              },
+              "x-odta": "odta:Funfair"
+            },
+            {
+              "id": "01a21000-8800-7e2b-bf87-ce8db3d498f6",
+              "name": {
+                "de-DE": "Historischer Umzug",
+                "en-GB": "Historical parade"
+              },
+              "x-odta": "odta:HistoricalParade"
+            },
+            {
+              "id": "01a21000-8800-7918-b072-509c560416ef",
+              "name": {
+                "de-DE": "Illumination",
+                "en-GB": "Illumination"
+              },
+              "x-odta": "odta:Illumination"
+            },
+            {
+              "id": "01a21000-8800-7725-812e-e7f1f5edebd7",
+              "name": {
+                "de-DE": "Straßenfest",
+                "en-GB": "Street festival"
+              },
+              "x-odta": "odta:StreetFestival"
+            },
+            {
+              "id": "01a21000-8800-7bb1-ad5f-8c3f01f8987d",
+              "name": {
+                "de-DE": "Dorffest",
+                "en-GB": "Village festival"
+              },
+              "x-odta": "odta:VillageFestival"
+            },
+            {
+              "id": "01a21000-8800-7cb8-a24f-e1b983e8527b",
+              "name": {
+                "de-DE": "Erntefest",
+                "en-GB": "Harvest festival"
+              },
+              "x-odta": "odta:HarvestFestival"
+            },
+            {
+              "id": "01a21000-8800-7fd7-8844-bd3c9a7f703e",
+              "name": {
+                "de-DE": "Weinfest",
+                "en-GB": "Wine festival"
+              },
+              "x-odta": "odta:WineFestival"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-7093-ac32-ff2600f84e9c",
+          "name": {
+            "de-DE": "Vorführung",
+            "en-GB": "Screening event"
+          },
+          "schemaOrg": "ScreeningEvent",
+          "x-odta": "odta:ScreeningEventEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-7b9b-b125-794f3853880d",
+              "name": {
+                "de-DE": "Kino / Lichtspiel",
+                "en-GB": "Cinema event"
+              },
+              "x-odta": "odta:CinemaEvent"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-781a-9a7c-835fc1282463",
+          "name": {
+            "de-DE": "Sportveranstaltung",
+            "en-GB": "Sports event"
+          },
+          "schemaOrg": "SportsEvent",
+          "x-odta": "odta:SportsEventEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-778b-b0b4-3174ac83a72e",
+              "name": {
+                "de-DE": "Leichtathletik",
+                "en-GB": "Athletics"
+              },
+              "x-odta": "odta:Athletics"
+            },
+            {
+              "id": "01a21000-8800-79a5-9986-f29976ec3ad9",
+              "name": {
+                "de-DE": "Basketball",
+                "en-GB": "Basketball"
+              },
+              "x-odta": "odta:Basketball"
+            },
+            {
+              "id": "01a21000-8800-7d92-9c91-9ad63a591605",
+              "name": {
+                "de-DE": "Bouldern",
+                "en-GB": "Bouldering"
+              },
+              "x-odta": "odta:Bouldering"
+            },
+            {
+              "id": "01a21000-8800-739d-ac87-fe200b6851e6",
+              "name": {
+                "de-DE": "Kanu",
+                "en-GB": "Canoe"
+              },
+              "x-odta": "odta:Canoe"
+            },
+            {
+              "id": "01a21000-8800-7d35-b7c3-538c5af84611",
+              "name": {
+                "de-DE": "Radsport",
+                "en-GB": "Cycling"
+              },
+              "x-odta": "odta:Cycling"
+            },
+            {
+              "id": "01a21000-8800-75cd-ab3f-80853665c7da",
+              "name": {
+                "de-DE": "Radtour",
+                "en-GB": "Cycling tour"
+              },
+              "x-odta": "odta:CyclingTour"
+            },
+            {
+              "id": "01a21000-8800-7f22-a8a7-5a3ddc3c2037",
+              "name": {
+                "de-DE": "Tanzen",
+                "en-GB": "Dancing"
+              },
+              "x-odta": "odta:Dancing"
+            },
+            {
+              "id": "01a21000-8800-77fa-885e-7fc7f6452420",
+              "name": {
+                "de-DE": "Fitness",
+                "en-GB": "Fitness"
+              },
+              "x-odta": "odta:Fitness"
+            },
+            {
+              "id": "01a21000-8800-7835-83a2-f1513f0ca6b2",
+              "name": {
+                "de-DE": "Fußball",
+                "en-GB": "Football"
+              },
+              "x-odta": "odta:Football"
+            },
+            {
+              "id": "01a21000-8800-7362-9047-26f1e5c4dd4f",
+              "name": {
+                "de-DE": "Golf",
+                "en-GB": "Golf"
+              },
+              "x-odta": "odta:Golf"
+            },
+            {
+              "id": "01a21000-8800-7972-8420-193009832aa4",
+              "name": {
+                "de-DE": "Turnen",
+                "en-GB": "Gymnastics"
+              },
+              "x-odta": "odta:Gymnastics"
+            },
+            {
+              "id": "01a21000-8800-791c-b223-47f71cc2e6a5",
+              "name": {
+                "de-DE": "Handball",
+                "en-GB": "Handball"
+              },
+              "x-odta": "odta:Handball"
+            },
+            {
+              "id": "01a21000-8800-73b8-8c2b-407d7251a9b4",
+              "name": {
+                "de-DE": "Wandern",
+                "en-GB": "Hiking"
+              },
+              "x-odta": "odta:Hiking"
+            },
+            {
+              "id": "01a21000-8800-7324-865e-202d1d3228a5",
+              "name": {
+                "de-DE": "Wandertour",
+                "en-GB": "Hiking tour"
+              },
+              "x-odta": "odta:HikingTour"
+            },
+            {
+              "id": "01a21000-8800-7d0a-8475-0f8f239bc60a",
+              "name": {
+                "de-DE": "Reiten",
+                "en-GB": "Horse riding"
+              },
+              "x-odta": "odta:HorseRiding"
+            },
+            {
+              "id": "01a21000-8800-74d1-ab81-cfa8f0d7e30e",
+              "name": {
+                "de-DE": "Eishockey",
+                "en-GB": "Ice hockey"
+              },
+              "x-odta": "odta:IceHockey"
+            },
+            {
+              "id": "01a21000-8800-7666-bdc3-03bf7a8f9b64",
+              "name": {
+                "de-DE": "Inlineskaten",
+                "en-GB": "Inline skating"
+              },
+              "x-odta": "odta:InLineSkating"
+            },
+            {
+              "id": "01a21000-8800-7612-b6a7-28646995512f",
+              "name": {
+                "de-DE": "Kayak",
+                "en-GB": "Kayak"
+              },
+              "x-odta": "odta:Kayak"
+            },
+            {
+              "id": "01a21000-8800-75e3-ab89-fd69bcd0ab97",
+              "name": {
+                "de-DE": "Kitesurfen",
+                "en-GB": "Kite surfing"
+              },
+              "x-odta": "odta:KiteSurfing"
+            },
+            {
+              "id": "01a21000-8800-7fe7-b71b-3fe8e6e86c69",
+              "name": {
+                "de-DE": "Kampfsport",
+                "en-GB": "Martial arts"
+              },
+              "x-odta": "odta:MartialArts"
+            },
+            {
+              "id": "01a21000-8800-78f1-9a26-a7be95a5059a",
+              "name": {
+                "de-DE": "Motorsport",
+                "en-GB": "Motorsport"
+              },
+              "x-odta": "odta:Motorsport"
+            },
+            {
+              "id": "01a21000-8800-771b-8ef9-f931e80d16ad",
+              "name": {
+                "de-DE": "Regatta",
+                "en-GB": "Regatta"
+              },
+              "x-odta": "odta:Regatta"
+            },
+            {
+              "id": "01a21000-8800-7ccc-b6ae-dca2186f886e",
+              "name": {
+                "de-DE": "Laufen",
+                "en-GB": "Running"
+              },
+              "x-odta": "odta:Running"
+            },
+            {
+              "id": "01a21000-8800-7099-9b3d-dadab8ac236f",
+              "name": {
+                "de-DE": "Segeln",
+                "en-GB": "Sailing"
+              },
+              "x-odta": "odta:Sailing"
+            },
+            {
+              "id": "01a21000-8800-7b3d-943e-ea4c61b73651",
+              "name": {
+                "de-DE": "Sportkurs",
+                "en-GB": "Sport course"
+              },
+              "x-odta": "odta:SportCourse"
+            },
+            {
+              "id": "01a21000-8800-7be4-af97-f6b6c7d30e93",
+              "name": {
+                "de-DE": "Stand-up-Paddling",
+                "en-GB": "Stand-up paddling"
+              },
+              "x-odta": "odta:StandUpPaddling"
+            },
+            {
+              "id": "01a21000-8800-77ed-abc4-a640e806d11e",
+              "name": {
+                "de-DE": "Schwimmen",
+                "en-GB": "Swimming"
+              },
+              "x-odta": "odta:Swimming"
+            },
+            {
+              "id": "01a21000-8800-77c4-9af7-18e9191b5e52",
+              "name": {
+                "de-DE": "Tennis",
+                "en-GB": "Tennis"
+              },
+              "x-odta": "odta:Tennis"
+            },
+            {
+              "id": "01a21000-8800-777b-a6ba-535175df4468",
+              "name": {
+                "de-DE": "Volleyball",
+                "en-GB": "Volleyball"
+              },
+              "x-odta": "odta:Volleyball"
+            },
+            {
+              "id": "01a21000-8800-79f3-aa05-4242c2c0b283",
+              "name": {
+                "de-DE": "Wassersport",
+                "en-GB": "Water sports"
+              },
+              "x-odta": "odta:WaterSports"
+            },
+            {
+              "id": "01a21000-8800-7955-9548-891a3bff11a5",
+              "name": {
+                "de-DE": "Yoga",
+                "en-GB": "Yoga"
+              },
+              "x-odta": "odta:Yoga"
+            },
+            {
+              "id": "01a21000-8800-77b1-989b-6053bdaaa5eb",
+              "name": {
+                "de-DE": "Ski alpin",
+                "en-GB": "Alpine Skiing"
+              },
+              "x-odta": "odta:AlpineSkiing"
+            },
+            {
+              "id": "01a21000-8800-762b-91b7-0ff78d1b7089",
+              "name": {
+                "de-DE": "Biathlon",
+                "en-GB": "Biathlon"
+              },
+              "x-odta": "odta:Biathlon"
+            },
+            {
+              "id": "01a21000-8800-7b5e-a35e-f135076a5795",
+              "name": {
+                "de-DE": "Skilanglauf",
+                "en-GB": "Cross-country Skiing"
+              },
+              "x-odta": "odta:CrossCountrySkiing"
+            },
+            {
+              "id": "01a21000-8800-7143-8eb8-05435f3266d5",
+              "name": {
+                "de-DE": "Skispringen",
+                "en-GB": "Ski Jumping"
+              },
+              "x-odta": "odta:SkiJumping"
+            },
+            {
+              "id": "01a21000-8800-7c49-81bd-7a2f9e99949a",
+              "name": {
+                "de-DE": "Wintersport",
+                "en-GB": "Winter sports"
+              },
+              "x-odta": "odta:Wintersport"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-77d3-93c7-640eb140ad17",
+          "name": {
+            "de-DE": "Bühne & Theater",
+            "en-GB": "Theater event"
+          },
+          "schemaOrg": "TheaterEvent",
+          "x-odta": "odta:TheaterEventEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-76db-bc6e-5ad5e6ca9479",
+              "name": {
+                "de-DE": "Ballett",
+                "en-GB": "Ballet"
+              },
+              "x-odta": "odta:Ballet"
+            },
+            {
+              "id": "01a21000-8800-7072-aa4b-6201b9f3ae6f",
+              "name": {
+                "de-DE": "Kindertheater",
+                "en-GB": "Children theater"
+              },
+              "x-odta": "odta:ChildrenTheater"
+            },
+            {
+              "id": "01a21000-8800-7f24-92df-2022b6c70273",
+              "name": {
+                "de-DE": "Comedy",
+                "en-GB": "Comedy"
+              },
+              "x-odta": "odta:Comedy"
+            },
+            {
+              "id": "01a21000-8800-7700-9c93-34ac26039124",
+              "name": {
+                "de-DE": "Tanztheater",
+                "en-GB": "Dance theater"
+              },
+              "x-odta": "odta:DanceTheater"
+            },
+            {
+              "id": "01a21000-8800-7918-a70c-fbe37588a149",
+              "name": {
+                "de-DE": "Musical",
+                "en-GB": "Musical"
+              },
+              "x-odta": "odta:Musical"
+            },
+            {
+              "id": "01a21000-8800-7052-8711-3b13413fd8d4",
+              "name": {
+                "de-DE": "Musiktheater",
+                "en-GB": "Musical theater"
+              },
+              "x-odta": "odta:MusicalTheater"
+            },
+            {
+              "id": "01a21000-8800-76d7-9b5a-76675a178d42",
+              "name": {
+                "de-DE": "Freilichttheater",
+                "en-GB": "Open-air theater"
+              },
+              "x-odta": "odta:OpenAirTheater"
+            },
+            {
+              "id": "01a21000-8800-7b18-87d1-a0738c77c2de",
+              "name": {
+                "de-DE": "Oper",
+                "en-GB": "Opera"
+              },
+              "x-odta": "odta:Opera"
+            },
+            {
+              "id": "01a21000-8800-7790-a0a9-0d83c88c9a9c",
+              "name": {
+                "de-DE": "Operette",
+                "en-GB": "Operetta"
+              },
+              "x-odta": "odta:Operetta"
+            },
+            {
+              "id": "01a21000-8800-728e-94e5-e40efb12440d",
+              "name": {
+                "de-DE": "Theaterfestival",
+                "en-GB": "Theater festival"
+              },
+              "x-odta": "odta:TheaterFestival"
+            },
+            {
+              "id": "01a21000-8800-7d5d-b17c-33e50d799574",
+              "name": {
+                "de-DE": "Varieté",
+                "en-GB": "Variety show"
+              },
+              "x-odta": "odta:VarietyShow"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-7b30-b42e-406dc500dccc",
+          "name": {
+            "de-DE": "Markt",
+            "en-GB": "Sale event"
+          },
+          "schemaOrg": "SaleEvent",
+          "x-odta": "odta:SaleEventEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-75f6-8cb9-d6d70c1084fd",
+              "name": {
+                "de-DE": "Adventsmarkt",
+                "en-GB": "Advent market"
+              },
+              "x-odta": "odta:AdventMarket"
+            },
+            {
+              "id": "01a21000-8800-7437-b9b9-de31fba406cb",
+              "name": {
+                "de-DE": "Kunsthandwerkermarkt",
+                "en-GB": "Arts and crafts fair"
+              },
+              "x-odta": "odta:ArtsAndCraftsFair"
+            },
+            {
+              "id": "01a21000-8800-76b4-9551-5a96d3d0af46",
+              "name": {
+                "de-DE": "Herbstmarkt",
+                "en-GB": "Autumn market"
+              },
+              "x-odta": "odta:AutumnMarket"
+            },
+            {
+              "id": "01a21000-8800-7167-bbb1-4bcbba23f9d1",
+              "name": {
+                "de-DE": "Weihnachtsmarkt",
+                "en-GB": "Christmas market"
+              },
+              "x-odta": "odta:ChristmasMarket"
+            },
+            {
+              "id": "01a21000-8800-7605-a53d-06e1e658b66e",
+              "name": {
+                "de-DE": "Ostermarkt",
+                "en-GB": "Easter market"
+              },
+              "x-odta": "odta:EasterMarket"
+            },
+            {
+              "id": "01a21000-8800-78b3-89a9-6bedd9bd3901",
+              "name": {
+                "de-DE": "Bauernmarkt",
+                "en-GB": "Farmers market"
+              },
+              "x-odta": "odta:FarmersMarket"
+            },
+            {
+              "id": "01a21000-8800-7b9a-a2eb-ea0e6b24733a",
+              "name": {
+                "de-DE": "Flohmarkt",
+                "en-GB": "Flea market"
+              },
+              "x-odta": "odta:FleaMarket"
+            },
+            {
+              "id": "01a21000-8800-73f7-a1c3-cdd1b8925aad",
+              "name": {
+                "de-DE": "Historischer Markt",
+                "en-GB": "Historical market"
+              },
+              "x-odta": "odta:HistoricalMarket"
+            },
+            {
+              "id": "01a21000-8800-7dad-950c-6fb67127cd50",
+              "name": {
+                "de-DE": "Mittelaltermarkt",
+                "en-GB": "Medieval market"
+              },
+              "x-odta": "odta:MedievalMarket"
+            },
+            {
+              "id": "01a21000-8800-7994-8bb2-9833a15f9ec4",
+              "name": {
+                "de-DE": "Hochzeitsmesse",
+                "en-GB": "Wedding fair"
+              },
+              "x-odta": "odta:WeddingFair"
+            },
+            {
+              "id": "01a21000-8800-794b-9bcb-70ab2f841595",
+              "name": {
+                "de-DE": "Regionalmarkt",
+                "en-GB": "Regional market"
+              },
+              "x-odta": "odta:RegionalMarket"
+            },
+            {
+              "id": "01a21000-8800-7ed7-9bd6-d7aac9bac922",
+              "name": {
+                "de-DE": "Ausstellermarkt",
+                "en-GB": "Exhibitors’ market"
+              },
+              "x-odta": "odta:ExhibitorsMarket"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-71c5-af40-12d5aaf953b8",
+          "name": {
+            "de-DE": "Kulinarik",
+            "en-GB": "Food event"
+          },
+          "schemaOrg": "FoodEvent",
+          "x-odta": "odta:FoodEventEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-7026-92b4-9e480d54c161",
+              "name": {
+                "de-DE": "Kulinarischer Markt",
+                "en-GB": "Food market"
+              },
+              "x-odta": "odta:FoodMarket"
+            },
+            {
+              "id": "01a21000-8800-74dd-a84a-a4c2d22a8e00",
+              "name": {
+                "de-DE": "Literarisches Dinner",
+                "en-GB": "Literary dinner"
+              },
+              "x-odta": "odta:LiteraryDinner"
+            },
+            {
+              "id": "01a21000-8800-7037-9789-257bda1fb290",
+              "name": {
+                "de-DE": "Musical-Dinner",
+                "en-GB": "Musical dinner"
+              },
+              "x-odta": "odta:MusicalDinner"
+            },
+            {
+              "id": "01a21000-8800-7ec8-81fd-ce3fbec0d25e",
+              "name": {
+                "de-DE": "Street-Food-Festival",
+                "en-GB": "Street food festival"
+              },
+              "x-odta": "odta:StreetFoodFestival"
+            },
+            {
+              "id": "01a21000-8800-78d8-a20d-940aa1156b35",
+              "name": {
+                "de-DE": "Verkostung",
+                "en-GB": "Tasting"
+              },
+              "x-odta": "odta:Tasting"
+            },
+            {
+              "id": "01a21000-8800-74d1-9e69-a5a224b65df7",
+              "name": {
+                "de-DE": "Brunch",
+                "en-GB": "Brunch"
+              },
+              "x-odta": "odta:Brunch"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-71fe-b671-3e6047390e3b",
+      "name": {
+        "de-DE": "Tourenarten",
+        "en-GB": "Kinds of tour"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-71b0-ba08-585b336af1cf",
+          "name": {
+            "de-DE": "Wandern",
+            "en-GB": "Hiking"
+          },
+          "x-odta": "odta:HikingTrailEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-7e16-a52f-b30f69f251a4",
+              "name": {
+                "de-DE": "Wanderweg",
+                "en-GB": "Hiking trail"
+              },
+              "x-odta": "odta:HikeTrail"
+            },
+            {
+              "id": "01a21000-8800-739d-b7bc-8ebcde5b0ebb",
+              "name": {
+                "de-DE": "Fernwanderweg",
+                "en-GB": "Long-distance hiking trail"
+              },
+              "x-odta": "odta:LongDistanceHikeTrail"
+            },
+            {
+              "id": "01a21000-8800-7ba3-a639-bdf07540d369",
+              "name": {
+                "de-DE": "Pilgerweg",
+                "en-GB": "Pilgrimage trail"
+              },
+              "x-odta": "odta:PilgrimageTrail"
+            },
+            {
+              "id": "01a21000-8800-7d55-a12c-5f076c3adde4",
+              "name": {
+                "de-DE": "Themenweg",
+                "en-GB": "Thematic trail"
+              },
+              "x-odta": "odta:ThematicTrail"
+            },
+            {
+              "id": "01a21000-8800-7a4f-85b0-8b6ac00c5adf",
+              "name": {
+                "de-DE": "Sightseeingweg",
+                "en-GB": "Sightseeing trail"
+              },
+              "x-odta": "odta:SightseeingTrail"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-72e3-9e11-219b724ed461",
+          "name": {
+            "de-DE": "Radfahren",
+            "en-GB": "Biking"
+          },
+          "x-odta": "odta:BikingTrailEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-7131-a457-7658f17503fd",
+              "name": {
+                "de-DE": "Fahrradtour",
+                "en-GB": "Bike tour"
+              },
+              "x-odta": "odta:BikeTour"
+            },
+            {
+              "id": "01a21000-8800-7a06-bd1c-04f21d8f8258",
+              "name": {
+                "de-DE": "Mountainbike-Tour",
+                "en-GB": "Mountainbike tour"
+              },
+              "x-odta": "odta:MountainBikeTour"
+            },
+            {
+              "id": "01a21000-8800-76eb-bf1d-91471daa53b1",
+              "name": {
+                "de-DE": "Rennradtour",
+                "en-GB": "Racing bike tour"
+              },
+              "x-odta": "odta:RacingBikeTour"
+            },
+            {
+              "id": "01a21000-8800-74a7-9b39-d9f07dbdfc0f",
+              "name": {
+                "de-DE": "Fernradtour",
+                "en-GB": "Long distance bike tour"
+              },
+              "x-odta": "odta:LongDistanceBikeTour"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-726b-a24b-fc57fae61098",
+          "name": {
+            "de-DE": "Spazieren & Skaten",
+            "en-GB": "Walking and skating"
+          },
+          "x-odta": "odta:WalkingAndSkatingTrailEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-7550-b5d2-8ec09417264d",
+              "name": {
+                "de-DE": "Nordic Walking",
+                "en-GB": "Nordic Walking"
+              },
+              "x-odta": "odta:NordicWalking"
+            },
+            {
+              "id": "01a21000-8800-75c8-ab60-8bc156572e3f",
+              "name": {
+                "de-DE": "Joggen",
+                "en-GB": "Jogging"
+              },
+              "x-odta": "odta:Jogging"
+            },
+            {
+              "id": "01a21000-8800-7efd-b276-69f33a129307",
+              "name": {
+                "de-DE": "Trailrunning",
+                "en-GB": "Trail running"
+              },
+              "x-odta": "odta:TrailRunning"
+            },
+            {
+              "id": "01a21000-8800-7d0f-b072-7855f324cbaf",
+              "name": {
+                "de-DE": "Inlineskating",
+                "en-GB": "Inline skating"
+              },
+              "x-odta": "odta:InlineSkating"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-7a60-9ca8-9db428462228",
+          "name": {
+            "de-DE": "Bergsport",
+            "en-GB": "Mountaineering"
+          },
+          "x-odta": "odta:MountaineeringTrailEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-707d-a3bc-dc77da6c6026",
+              "name": {
+                "de-DE": "Klettersteig",
+                "en-GB": "Via Ferrata"
+              },
+              "x-odta": "odta:ViaFerrata"
+            },
+            {
+              "id": "01a21000-8800-771e-bd2b-58005bedb6d9",
+              "name": {
+                "de-DE": "Bergtour",
+                "en-GB": "Mountain tour"
+              },
+              "x-odta": "odta:MountainTour"
+            },
+            {
+              "id": "01a21000-8800-76e7-87a1-6326a463d9bf",
+              "name": {
+                "de-DE": "Alpintour",
+                "en-GB": "Alpine tour"
+              },
+              "x-odta": "odta:AlpineTour"
+            },
+            {
+              "id": "01a21000-8800-760b-9921-24c88f6a1e60",
+              "name": {
+                "de-DE": "Hochtour",
+                "en-GB": "High altitude tour"
+              },
+              "x-odta": "odta:HighAltitudeTour"
+            },
+            {
+              "id": "01a21000-8800-73e4-9062-5966ad42e0f5",
+              "name": {
+                "de-DE": "Alpinklettern",
+                "en-GB": "Alpine climbing"
+              },
+              "x-odta": "odta:AlpineClimbing"
+            },
+            {
+              "id": "01a21000-8800-72a3-8ae9-1aedccde9a24",
+              "name": {
+                "de-DE": "Eisklettern",
+                "en-GB": "Ice climbing"
+              },
+              "x-odta": "odta:IceClimbing"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-750b-917d-9faae31ce5f5",
+          "name": {
+            "de-DE": "Auf dem Wasser",
+            "en-GB": "On the water"
+          },
+          "x-odta": "odta:WaterTrailEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-783f-9a91-f52a42e17991",
+              "name": {
+                "de-DE": "Canyoning",
+                "en-GB": "Canyoning"
+              },
+              "x-odta": "odta:Canyoning"
+            },
+            {
+              "id": "01a21000-8800-76ea-aeca-659b1c6c21e9",
+              "name": {
+                "de-DE": "Kanu",
+                "en-GB": "Canoe"
+              },
+              "x-odta": "odta:Canoe"
+            },
+            {
+              "id": "01a21000-8800-7d27-b4a8-905910025153",
+              "name": {
+                "de-DE": "Kayak",
+                "en-GB": "Kayak"
+              },
+              "x-odta": "odta:Kayak"
+            },
+            {
+              "id": "01a21000-8800-7e3b-80e7-55886c380677",
+              "name": {
+                "de-DE": "Motorboot",
+                "en-GB": "Motorboat"
+              },
+              "x-odta": "odta:Motorboat"
+            },
+            {
+              "id": "01a21000-8800-7819-81e9-f9a249c9ccef",
+              "name": {
+                "de-DE": "Rafting",
+                "en-GB": "Rafting"
+              },
+              "x-odta": "odta:Rafting"
+            },
+            {
+              "id": "01a21000-8800-7405-b1f4-a209d3e46449",
+              "name": {
+                "de-DE": "Stand-up Paddle",
+                "en-GB": "Stand-up Paddle"
+              },
+              "x-odta": "odta:SUP"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-7057-8f35-c160473e1b50",
+          "name": {
+            "de-DE": "Reiten",
+            "en-GB": "Horse riding"
+          },
+          "x-odta": "odta:HorseTrailEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-7c75-9e24-7f075125f438",
+              "name": {
+                "de-DE": "Reiten",
+                "en-GB": "Horse riding"
+              },
+              "x-odta": "odta:HorseRiding"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-77f0-9349-d2629273be96",
+          "name": {
+            "de-DE": "Motorisiert",
+            "en-GB": "Motorised"
+          },
+          "x-odta": "odta:MotorisedTrailEnumeration",
+          "children": [
+            {
+              "id": "01a21000-8800-7b6e-a8c7-f187bef6a213",
+              "name": {
+                "de-DE": "Panorama",
+                "en-GB": "Panorama"
+              },
+              "x-odta": "odta:Panorama"
+            },
+            {
+              "id": "01a21000-8800-7974-b369-671bfc2d330d",
+              "name": {
+                "de-DE": "Motorrad",
+                "en-GB": "Motorcycle"
+              },
+              "x-odta": "odta:Motorcycle"
+            },
+            {
+              "id": "01a21000-8800-7127-b639-d7c2dec48743",
+              "name": {
+                "de-DE": "Offroad",
+                "en-GB": "Offroad"
+              },
+              "x-odta": "odta:Offroad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-74d6-ae6d-ba99598d6d66",
+      "name": {
+        "de-DE": "POI-Arten",
+        "en-GB": "Kinds of POI"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-775d-a9ac-2056faa8f86f",
+          "name": {
+            "de-DE": "Historisches Bauwerk",
+            "en-GB": "Landmarks or historical buildings"
+          },
+          "schemaOrg": "LandmarksOrHistoricalBuildings",
+          "x-odta": "schema:LandmarksOrHistoricalBuildings"
+        },
+        {
+          "id": "01a21000-8800-7b49-b78e-52574126ef08",
+          "name": {
+            "de-DE": "Lokales Geschäft",
+            "en-GB": "Local business"
+          },
+          "schemaOrg": "LocalBusiness",
+          "x-odta": "schema:LocalBusiness"
+        },
+        {
+          "id": "01a21000-8800-796c-83c1-8227b58b4840",
+          "name": {
+            "de-DE": "Museum",
+            "en-GB": "Museum"
+          },
+          "schemaOrg": "Museum",
+          "x-odta": "schema:Museum"
+        },
+        {
+          "id": "01a21000-8800-76fc-8a75-2155599058d8",
+          "name": {
+            "de-DE": "Park",
+            "en-GB": "Park"
+          },
+          "schemaOrg": "Park",
+          "x-odta": "schema:Park"
+        },
+        {
+          "id": "01a21000-8800-7637-bea5-70a6f6168533",
+          "name": {
+            "de-DE": "Tourist-Information",
+            "en-GB": "Tourist information center"
+          },
+          "schemaOrg": "TouristInformationCenter",
+          "x-odta": "schema:TouristInformationCenter"
+        },
+        {
+          "id": "01a21000-8800-7cca-8eb0-4a3ea01d8b87",
+          "name": {
+            "de-DE": "Touristische Attraktion",
+            "en-GB": "Tourist attraction"
+          },
+          "schemaOrg": "TouristAttraction",
+          "x-odta": "schema:TouristAttraction"
+        },
+        {
+          "id": "01a21000-8800-7176-883e-2def4860fa51",
+          "name": {
+            "de-DE": "Infrastruktur",
+            "en-GB": "Infrastructure"
+          },
+          "x-odta": "odta:Infrastructure"
+        },
+        {
+          "id": "01a21000-8800-7557-8ed9-80711c74b6c3",
+          "name": {
+            "de-DE": "Höhle oder Bergwerk",
+            "en-GB": "Cave or mine"
+          },
+          "x-odta": "odta:CaveOrMine",
+          "children": [
+            {
+              "id": "01a21000-8800-7580-90ab-c0effbebe6ee",
+              "name": {
+                "de-DE": "Höhle",
+                "en-GB": "Cave"
+              },
+              "x-odta": "odta:Cave"
+            },
+            {
+              "id": "01a21000-8800-7edd-971b-24231b777c79",
+              "name": {
+                "de-DE": "Tropfsteinhöhle",
+                "en-GB": "Stalactite Cave"
+              },
+              "x-odta": "odta:StalactiteCave"
+            },
+            {
+              "id": "01a21000-8800-73ac-a316-856a9c84aeb8",
+              "name": {
+                "de-DE": "Schaubergwerk",
+                "en-GB": "Show Mine"
+              },
+              "x-odta": "odta:ShowMine"
+            },
+            {
+              "id": "01a21000-8800-7a04-add8-2f4b4331249e",
+              "name": {
+                "de-DE": "Grotte",
+                "en-GB": "Grotto"
+              },
+              "x-odta": "odta:Grotto"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-78dc-897f-647794c784ed",
+          "name": {
+            "de-DE": "Veranstaltungsort",
+            "en-GB": "Event venue"
+          },
+          "schemaOrg": "EventVenue",
+          "x-odta": "schema:EventVenue",
+          "children": [
+            {
+              "id": "01a21000-8800-7cef-a2cd-741f3b7ee09a",
+              "name": {
+                "de-DE": "Kongresszentrum",
+                "en-GB": "Congress Center"
+              },
+              "x-odta": "odta:CongressCenter"
+            },
+            {
+              "id": "01a21000-8800-7d92-a52e-dbde609f9b31",
+              "name": {
+                "de-DE": "Freilichtbühne",
+                "en-GB": "Open-Air Stage"
+              },
+              "x-odta": "odta:OpenAirStage"
+            },
+            {
+              "id": "01a21000-8800-7e04-8541-7d40cc9e89ce",
+              "name": {
+                "de-DE": "Theater",
+                "en-GB": "Theater"
+              },
+              "x-odta": "odta:Theater"
+            },
+            {
+              "id": "01a21000-8800-7fb8-9c15-b18ceefe8b68",
+              "name": {
+                "de-DE": "Konzerthalle",
+                "en-GB": "Concert Hall"
+              },
+              "x-odta": "odta:ConcertHall"
+            },
+            {
+              "id": "01a21000-8800-7dd7-9325-30c419d748cc",
+              "name": {
+                "de-DE": "Kulturzentrum",
+                "en-GB": "Culture center"
+              },
+              "x-odta": "odta:CultureCenter"
+            },
+            {
+              "id": "01a21000-8800-7966-aa6f-db5310a8300c",
+              "name": {
+                "de-DE": "Opernhaus",
+                "en-GB": "Opera House"
+              },
+              "x-odta": "odta:OperaHouse"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-76cb-81bc-ec68dd9bb0e0",
+          "name": {
+            "de-DE": "Gesundheit & Schönheit",
+            "en-GB": "Health and beauty business"
+          },
+          "schemaOrg": "HealthAndBeautyBusiness",
+          "x-odta": "schema:HealthAndBeautyBusiness",
+          "children": [
+            {
+              "id": "01a21000-8800-7077-95a9-050087ec6962",
+              "name": {
+                "de-DE": "Rehabilitationszentrum",
+                "en-GB": "Rehabilitation Center"
+              },
+              "x-odta": "odta:RehabilitationCenter"
+            },
+            {
+              "id": "01a21000-8800-72be-b22d-d11f0eddb99e",
+              "name": {
+                "de-DE": "Wassertretanlage",
+                "en-GB": "Water Treading"
+              },
+              "x-odta": "odta:WaterTreading"
+            },
+            {
+              "id": "01a21000-8800-7eef-93a8-9e620bdcd012",
+              "name": {
+                "de-DE": "Wellnesszentrum",
+                "en-GB": "Wellness Center"
+              },
+              "x-odta": "odta:WellnessCenter"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-7822-ad5f-d02ff3a688ca",
+          "name": {
+            "de-DE": "Naturattraktion",
+            "en-GB": "Nature attraction"
+          },
+          "x-odta": "odta:NatureAttraction",
+          "children": [
+            {
+              "id": "01a21000-8800-7411-9516-7259ac04be9f",
+              "name": {
+                "de-DE": "Schutzgebiet",
+                "en-GB": "Protected Area"
+              },
+              "x-odta": "odta:ProtectedArea"
+            },
+            {
+              "id": "01a21000-8800-7672-9b50-f58d4bf93017",
+              "name": {
+                "de-DE": "Felsen",
+                "en-GB": "Rock"
+              },
+              "x-odta": "odta:Rock"
+            },
+            {
+              "id": "01a21000-8800-7983-88e2-fcf0b5ddf338",
+              "name": {
+                "de-DE": "Findling",
+                "en-GB": "Erratic boulder"
+              },
+              "x-odta": "odta:Foundling"
+            },
+            {
+              "id": "01a21000-8800-7765-af07-853f773bf65e",
+              "name": {
+                "de-DE": "Quelle",
+                "en-GB": "Spring"
+              },
+              "x-odta": "odta:Spring"
+            },
+            {
+              "id": "01a21000-8800-7350-9045-fd7e14ae150b",
+              "name": {
+                "de-DE": "Baum",
+                "en-GB": "Tree"
+              },
+              "x-odta": "odta:Tree"
+            },
+            {
+              "id": "01a21000-8800-791d-8e9c-5c8e53c90f4c",
+              "name": {
+                "de-DE": "Berggipfel",
+                "en-GB": "Mountain Peak"
+              },
+              "x-odta": "odta:MountainPeak"
+            },
+            {
+              "id": "01a21000-8800-7749-aa39-67478dd8c05f",
+              "name": {
+                "de-DE": "Naturdenkmal",
+                "en-GB": "Natural Monument"
+              },
+              "x-odta": "odta:NaturalMonument"
+            },
+            {
+              "id": "01a21000-8800-7c47-9c18-c411254c50e7",
+              "name": {
+                "de-DE": "Naturschutzgebiet",
+                "en-GB": "Nature Reserve"
+              },
+              "x-odta": "odta:NatureReserve"
+            },
+            {
+              "id": "01a21000-8800-7b16-a78a-6058510e159e",
+              "name": {
+                "de-DE": "Wald",
+                "en-GB": "Forest"
+              },
+              "x-odta": "odta:Forest"
+            },
+            {
+              "id": "01a21000-8800-766e-be3f-b019641306e2",
+              "name": {
+                "de-DE": "Heide",
+                "en-GB": "Heathland"
+              },
+              "x-odta": "odta:Heathland"
+            },
+            {
+              "id": "01a21000-8800-7db9-892f-ad3245b67458",
+              "name": {
+                "de-DE": "Teich",
+                "en-GB": "Pond"
+              },
+              "x-odta": "odta:Pond"
+            },
+            {
+              "id": "01a21000-8800-7925-ba70-42f0951e8959",
+              "name": {
+                "de-DE": "Kanal",
+                "en-GB": "Canal"
+              },
+              "x-odta": "odta:Canal"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-7614-86c7-57de347c2cbc",
+          "name": {
+            "de-DE": "Schwimmbad",
+            "en-GB": "Public swimming pool"
+          },
+          "schemaOrg": "PublicSwimmingPool",
+          "x-odta": "schema:PublicSwimmingPool",
+          "children": [
+            {
+              "id": "01a21000-8800-7ded-b41d-8c8f3ab75b55",
+              "name": {
+                "de-DE": "Erlebnisbad",
+                "en-GB": "Adventure"
+              },
+              "x-odta": "odta:Adventure"
+            },
+            {
+              "id": "01a21000-8800-721c-98cf-5dd7cf8e2e7f",
+              "name": {
+                "de-DE": "Freizeitbad",
+                "en-GB": "Leisure pool"
+              },
+              "x-odta": "odta:Leisure"
+            },
+            {
+              "id": "01a21000-8800-7719-b1e1-96c1823b9bb9",
+              "name": {
+                "de-DE": "Thermalbad",
+                "en-GB": "Thermal"
+              },
+              "x-odta": "odta:Thermal"
+            },
+            {
+              "id": "01a21000-8800-79ca-a00c-599bb5aceb6c",
+              "name": {
+                "de-DE": "Freibad",
+                "en-GB": "Outdoor"
+              },
+              "x-odta": "odta:Outdoor"
+            },
+            {
+              "id": "01a21000-8800-750a-81b9-ef6ff7065bcc",
+              "name": {
+                "de-DE": "Schwimmhalle",
+                "en-GB": "Indoor"
+              },
+              "x-odta": "odta:Indoor"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-7edc-8206-510a5bbf7cad",
+          "name": {
+            "de-DE": "Sauna",
+            "en-GB": "Sauna"
+          },
+          "x-odta": "odta:Sauna",
+          "children": [
+            {
+              "id": "01a21000-8800-7056-9724-0f65e1498871",
+              "name": {
+                "de-DE": "Einzelsauna",
+                "en-GB": "Individual Sauna"
+              },
+              "x-odta": "odta:IndividualSauna"
+            },
+            {
+              "id": "01a21000-8800-7f02-8401-5625297cabff",
+              "name": {
+                "de-DE": "Saunalandschaft",
+                "en-GB": "Sauna Park"
+              },
+              "x-odta": "odta:SaunaPark"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-7f4c-a73f-9b66f4ac559a",
+          "name": {
+            "de-DE": "Sportstätte",
+            "en-GB": "Sports activity location"
+          },
+          "schemaOrg": "SportsActivityLocation",
+          "x-odta": "schema:SportsActivityLocation",
+          "children": [
+            {
+              "id": "01a21000-8800-78b4-bed6-9f7166cd6997",
+              "name": {
+                "de-DE": "Kegelbahn",
+                "en-GB": "Nine-pin bowling alley"
+              },
+              "x-odta": "odta:NinePinBowlingAlley"
+            },
+            {
+              "id": "01a21000-8800-7840-800a-f37c3aa87882",
+              "name": {
+                "de-DE": "Kletterwand",
+                "en-GB": "Climbing wall"
+              },
+              "x-odta": "odta:ClimbingWall"
+            },
+            {
+              "id": "01a21000-8800-716d-9188-33e71b2c642b",
+              "name": {
+                "de-DE": "Trimm-dich-Pfad",
+                "en-GB": "Fitness trail"
+              },
+              "x-odta": "odta:FitnessTrail"
+            }
+          ]
+        },
+        {
+          "id": "01a21000-8800-7f1c-950d-f1e3da4f96f8",
+          "name": {
+            "de-DE": "Zoo",
+            "en-GB": "Zoo"
+          },
+          "schemaOrg": "Zoo",
+          "x-odta": "schema:Zoo",
+          "children": [
+            {
+              "id": "01a21000-8800-75ac-bb87-89ae0732e0ac",
+              "name": {
+                "de-DE": "Tiergehege",
+                "en-GB": "Animal enclosure"
+              },
+              "x-odta": "odta:AnimalEnclosure"
+            },
+            {
+              "id": "01a21000-8800-7664-898f-ca7a727c22cf",
+              "name": {
+                "de-DE": "Wildpark",
+                "en-GB": "Game park"
+              },
+              "x-odta": "odta:GamePark"
+            },
+            {
+              "id": "01a21000-8800-764d-b3a5-87400c39589d",
+              "name": {
+                "de-DE": "Tierpark",
+                "en-GB": "Animal park"
+              },
+              "x-odta": "odta:AnimalPark"
+            },
+            {
+              "id": "01a21000-8800-7fb7-8c65-3a461916cc88",
+              "name": {
+                "de-DE": "Tiergarten",
+                "en-GB": "Animal garden"
+              },
+              "x-odta": "odta:AnimalGarden"
+            },
+            {
+              "id": "01a21000-8800-79f4-8af1-b7405e283a34",
+              "name": {
+                "de-DE": "Vogelpark",
+                "en-GB": "Bird park"
+              },
+              "x-odta": "odta:BirdPark"
+            },
+            {
+              "id": "01a21000-8800-7178-a823-bee9453dd0c7",
+              "name": {
+                "de-DE": "Schmetterlingspark",
+                "en-GB": "Butterfly park"
+              },
+              "x-odta": "odta:ButterflyPark"
+            },
+            {
+              "id": "01a21000-8800-73b1-b8b9-36f36382edfa",
+              "name": {
+                "de-DE": "Streichelzoo",
+                "en-GB": "Petting zoo"
+              },
+              "x-odta": "odta:PettingZoo"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "features": [
+    {
+      "id": "01a21000-8800-7c60-ae78-00aceeacfac5",
+      "name": {
+        "de-DE": "Ausstattung",
+        "en-GB": "Amenities"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-7fd1-a0f8-466f5f21dc7a",
+          "name": {
+            "de-DE": "Pool",
+            "en-GB": "Pool availability"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:PoolAvailability"
+        },
+        {
+          "id": "01a21000-8800-79d8-bd59-00a3a16b0ea7",
+          "name": {
+            "de-DE": "Spa",
+            "en-GB": "Spa availability"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:SpaAvailability"
+        },
+        {
+          "id": "01a21000-8800-7ad4-a41d-25c2da5afab3",
+          "name": {
+            "de-DE": "Fitnessraum oder Sauna",
+            "en-GB": "Gym or sauna availability"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:GymOrSaunaAvailability"
+        },
+        {
+          "id": "01a21000-8800-7b27-af27-0f751d55e399",
+          "name": {
+            "de-DE": "E-Ladestationen",
+            "en-GB": "EV charging stations"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:EChargingStations"
+        },
+        {
+          "id": "01a21000-8800-79f2-a6f6-22b43378d44a",
+          "name": {
+            "de-DE": "Parkplätze",
+            "en-GB": "Parking lots"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:ParkingLots"
+        },
+        {
+          "id": "01a21000-8800-79be-8712-ce0398b11f19",
+          "name": {
+            "de-DE": "Parkhaus, Tiefgarage",
+            "en-GB": "Parking garages"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:ParkingGarages"
+        },
+        {
+          "id": "01a21000-8800-7197-aa98-d3a23df3cd37",
+          "name": {
+            "de-DE": "Barrierefreie Parkplätze",
+            "en-GB": "Accessible parking lots"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:AccessibleParkingLots"
+        },
+        {
+          "id": "01a21000-8800-7c3d-9bef-6ff1ec0c3dec",
+          "name": {
+            "de-DE": "Busparkplätze",
+            "en-GB": "Bus parking lots"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:BusParkingLots"
+        },
+        {
+          "id": "01a21000-8800-7c1a-abc2-392b89bbd42e",
+          "name": {
+            "de-DE": "Bus-Ein- und -Ausstiegsstelle",
+            "en-GB": "Bus loading and unloading"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:BusLoadUnloadAvailability"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-7af7-944a-470b0a107549",
+      "name": {
+        "de-DE": "Eigenschaften",
+        "en-GB": "Properties"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-74bf-a24e-b36de26c7266",
+          "name": {
+            "de-DE": "Haustiere erlaubt",
+            "en-GB": "Pets allowed"
+          },
+          "schemaOrg": "petsAllowed",
+          "schemaOrgValue": "true",
+          "x-odta": "schema:petsAllowed=true"
+        },
+        {
+          "id": "01a21000-8800-7dae-bdff-01386fbedb16",
+          "name": {
+            "de-DE": "Rauchen erlaubt",
+            "en-GB": "Smoking allowed"
+          },
+          "schemaOrg": "smokingAllowed",
+          "schemaOrgValue": "true",
+          "x-odta": "schema:smokingAllowed=true"
+        },
+        {
+          "id": "01a21000-8800-7c3f-87d6-8c17716b4eb6",
+          "name": {
+            "de-DE": "Bestuhlung flexibel",
+            "en-GB": "Flexible layout"
+          },
+          "x-odta": "odta:isLayoutFlexible=true"
+        },
+        {
+          "id": "01a21000-8800-736e-bff5-fb4ddf4ad2f1",
+          "name": {
+            "de-DE": "Eintritt frei",
+            "en-GB": "Free admission"
+          },
+          "schemaOrg": "isAccessibleForFree",
+          "schemaOrgValue": "true",
+          "x-odta": "schema:isAccessibleForFree=true"
+        },
+        {
+          "id": "01a21000-8800-772f-8f55-99ebdab3a94f",
+          "name": {
+            "de-DE": "Öffentlich zugänglich",
+            "en-GB": "Public access"
+          },
+          "schemaOrg": "publicAccess",
+          "schemaOrgValue": "true",
+          "x-odta": "schema:publicAccess=true"
+        },
+        {
+          "id": "01a21000-8800-77ca-8641-a5a620fa44bf",
+          "name": {
+            "de-DE": "Reservierung möglich",
+            "en-GB": "Accepts reservations"
+          },
+          "schemaOrg": "acceptsReservations",
+          "schemaOrgValue": "true",
+          "x-odta": "schema:acceptsReservations=true"
+        },
+        {
+          "id": "01a21000-8800-7656-b905-42bb254ee9c2",
+          "name": {
+            "de-DE": "Außengastronomie",
+            "en-GB": "Outdoor service"
+          },
+          "x-odta": "odta:outdoorService=true"
+        },
+        {
+          "id": "01a21000-8800-75b4-b6c4-f88ec35d2c71",
+          "name": {
+            "de-DE": "Rundweg",
+            "en-GB": "Circular trail"
+          },
+          "x-odta": "odta:circularTrail=true"
+        },
+        {
+          "id": "01a21000-8800-7a60-9eed-710aa90a8109",
+          "name": {
+            "de-DE": "Ruine",
+            "en-GB": "Has ruins"
+          },
+          "x-odta": "odta:hasRuins=true"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-71be-b133-efc3e4630d3d",
+      "name": {
+        "de-DE": "Tagungsraum-Ausstattung",
+        "en-GB": "Meeting room amenities"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-7a54-bea1-eda19198a1ff",
+          "name": {
+            "de-DE": "Klimaanlage",
+            "en-GB": "Air conditioning"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:AirConditioning"
+        },
+        {
+          "id": "01a21000-8800-739f-b303-65f4a9592896",
+          "name": {
+            "de-DE": "Backstage-Bereich",
+            "en-GB": "Back stage area"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:BackStageArea"
+        },
+        {
+          "id": "01a21000-8800-7830-8ead-49cc278cdde3",
+          "name": {
+            "de-DE": "Verdunkelbar",
+            "en-GB": "Blackout option"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:BlackoutOption"
+        },
+        {
+          "id": "01a21000-8800-787e-8af7-87a5b4c32ade",
+          "name": {
+            "de-DE": "Leinwand",
+            "en-GB": "Canvas"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:Canvas"
+        },
+        {
+          "id": "01a21000-8800-781a-a65a-337c291a80f6",
+          "name": {
+            "de-DE": "Konferenztechnik",
+            "en-GB": "Conference technology"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:ConferenceTechnology"
+        },
+        {
+          "id": "01a21000-8800-762a-8c10-e0afc6bb58b2",
+          "name": {
+            "de-DE": "Tageslicht",
+            "en-GB": "Daylight"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:Daylight"
+        },
+        {
+          "id": "01a21000-8800-7f75-9cf4-aa6a4de8fa05",
+          "name": {
+            "de-DE": "Flipchart",
+            "en-GB": "Flipchart"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:Flipchart"
+        },
+        {
+          "id": "01a21000-8800-7274-bbdc-7a737aa373d5",
+          "name": {
+            "de-DE": "Integrierte Beschallung",
+            "en-GB": "Integrated sound system"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:IntegratedSoundSystem"
+        },
+        {
+          "id": "01a21000-8800-7b0b-9787-6051457497e7",
+          "name": {
+            "de-DE": "Dolmetscherkabinen",
+            "en-GB": "Interpreter booths"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:InterpreterBooths"
+        },
+        {
+          "id": "01a21000-8800-79da-be57-fb1e2c8d2357",
+          "name": {
+            "de-DE": "Rednerpult",
+            "en-GB": "Lectern"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:Lectern"
+        },
+        {
+          "id": "01a21000-8800-796f-9d96-b27a5305dea3",
+          "name": {
+            "de-DE": "Licht- und Tonsteuerung",
+            "en-GB": "Lighting and sound control"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:LightingAndSoundControl"
+        },
+        {
+          "id": "01a21000-8800-77eb-ae05-db0607863d3f",
+          "name": {
+            "de-DE": "Medienanschlüsse",
+            "en-GB": "Media connections"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:MediaConnections"
+        },
+        {
+          "id": "01a21000-8800-7b85-9384-b589ad2f964d",
+          "name": {
+            "de-DE": "Multifunktional",
+            "en-GB": "Multifunctional"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:Multifunctional"
+        },
+        {
+          "id": "01a21000-8800-7429-ab7e-389305f95e43",
+          "name": {
+            "de-DE": "Befahrbar",
+            "en-GB": "Passable"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:Passable"
+        },
+        {
+          "id": "01a21000-8800-7f67-92e5-a84cf24e3896",
+          "name": {
+            "de-DE": "Präsentationstechnik",
+            "en-GB": "Presentation media technology"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:PresentationMediaTechnology"
+        },
+        {
+          "id": "01a21000-8800-73c2-9487-770faebe2bb6",
+          "name": {
+            "de-DE": "Teilbar",
+            "en-GB": "Separable"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:Separable"
+        },
+        {
+          "id": "01a21000-8800-7625-a90d-6e0b8cef5cb7",
+          "name": {
+            "de-DE": "Soundsystem",
+            "en-GB": "Sound system (Soundsystem)"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:Soundsystem"
+        },
+        {
+          "id": "01a21000-8800-7161-95b6-df3225049700",
+          "name": {
+            "de-DE": "Tonanlage",
+            "en-GB": "Sound system"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:SoundSystem"
+        },
+        {
+          "id": "01a21000-8800-7ae7-a737-9b1370151ca9",
+          "name": {
+            "de-DE": "Bühne",
+            "en-GB": "Stage"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:Stage"
+        },
+        {
+          "id": "01a21000-8800-7249-a81b-368e8d99a497",
+          "name": {
+            "de-DE": "Technikpersonal",
+            "en-GB": "Technical staff"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:TechnicalStaff"
+        },
+        {
+          "id": "01a21000-8800-727d-afe7-f891d23abc72",
+          "name": {
+            "de-DE": "Nutzbare Außenfläche",
+            "en-GB": "Usable outdoor area"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:UsableOutdoorArea"
+        },
+        {
+          "id": "01a21000-8800-7553-823a-5f8f711ecd02",
+          "name": {
+            "de-DE": "Garderobe",
+            "en-GB": "Wardrobe"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:Wardbrobe"
+        },
+        {
+          "id": "01a21000-8800-7f56-a74f-01912eeff1b5",
+          "name": {
+            "de-DE": "WLAN",
+            "en-GB": "WLAN"
+          },
+          "x-odta": "schema:amenityFeature/schema:valueReference=odta:WLAN"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-7756-ad10-63173bd7079a",
+      "name": {
+        "de-DE": "Catering",
+        "en-GB": "Catering"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-78be-a935-af5b209abcdc",
+          "name": {
+            "de-DE": "Fester Catering-Partner",
+            "en-GB": "Fixed catering partner"
+          },
+          "x-odta": "odta:meetingAndExhibitionFeature/odta:catering=odta:FixedCateringPartner"
+        },
+        {
+          "id": "01a21000-8800-7c09-9d38-fbddce8cd2d2",
+          "name": {
+            "de-DE": "Freie Wahl des Caterers",
+            "en-GB": "Free catering choice"
+          },
+          "x-odta": "odta:meetingAndExhibitionFeature/odta:catering=odta:FreeCateringChoice"
+        },
+        {
+          "id": "01a21000-8800-7f7d-9968-cafbb6275c69",
+          "name": {
+            "de-DE": "Hauseigenes Catering",
+            "en-GB": "Inhouse catering"
+          },
+          "x-odta": "odta:meetingAndExhibitionFeature/odta:catering=odta:InhouseCatering"
+        },
+        {
+          "id": "01a21000-8800-7600-bb0f-9057e6e4549a",
+          "name": {
+            "de-DE": "Externer Catering-Partner",
+            "en-GB": "External catering partner"
+          },
+          "x-odta": "odta:meetingAndExhibitionFeature/odta:catering=odta:ExternalCateringPartner"
+        },
+        {
+          "id": "01a21000-8800-7939-9557-739ea6138acf",
+          "name": {
+            "de-DE": "Keine Verpflegung",
+            "en-GB": "No food and beverages"
+          },
+          "x-odta": "odta:meetingAndExhibitionFeature/odta:catering=odta:NoFnB"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-7198-acfb-f28e093bed70",
+      "name": {
+        "de-DE": "Technik-Betreuung",
+        "en-GB": "Technical support"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-71a0-bf2a-2a0dea23af35",
+          "name": {
+            "de-DE": "Fester Technik-Partner",
+            "en-GB": "Fixed technician partner"
+          },
+          "x-odta": "odta:meetingAndExhibitionFeature/odta:technicalSupport=odta:FixedTechnicianPartner"
+        },
+        {
+          "id": "01a21000-8800-7c79-ac24-1db048cb241f",
+          "name": {
+            "de-DE": "Freie Wahl der Technik",
+            "en-GB": "Free technician choice"
+          },
+          "x-odta": "odta:meetingAndExhibitionFeature/odta:technicalSupport=odta:FreeTechnicianChoice"
+        },
+        {
+          "id": "01a21000-8800-732f-a09c-4f0f6d3c5ccd",
+          "name": {
+            "de-DE": "Hauseigene Technik",
+            "en-GB": "In-house technician"
+          },
+          "x-odta": "odta:meetingAndExhibitionFeature/odta:technicalSupport=odta:InhouseTechnician"
+        },
+        {
+          "id": "01a21000-8800-7ad4-a0ce-873da57320e4",
+          "name": {
+            "de-DE": "Externer technischer Partner",
+            "en-GB": "External technician partner"
+          },
+          "x-odta": "odta:meetingAndExhibitionFeature/odta:technicalSupport=odta:ExternalTechnicianPartner"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-7e31-97e0-5ece0f0e771c",
+      "name": {
+        "de-DE": "Zahlungsarten",
+        "en-GB": "Payment methods"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-7a10-a529-19e6e5b75506",
+          "name": {
+            "de-DE": "Vorkasse per Überweisung",
+            "en-GB": "By bank transfer in advance"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "By bank transfer in advance",
+          "x-odta": "schema:paymentAccepted=gr:ByBankTransferInAdvance"
+        },
+        {
+          "id": "01a21000-8800-715f-abe6-c3f1f5ded3fb",
+          "name": {
+            "de-DE": "Rechnung",
+            "en-GB": "By invoice"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "By invoice",
+          "x-odta": "schema:paymentAccepted=gr:ByInvoice"
+        },
+        {
+          "id": "01a21000-8800-7ac6-b994-8ffebd90b49d",
+          "name": {
+            "de-DE": "Barzahlung",
+            "en-GB": "Cash"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "Cash",
+          "x-odta": "schema:paymentAccepted=gr:Cash"
+        },
+        {
+          "id": "01a21000-8800-7725-ad02-6cd681f2a5af",
+          "name": {
+            "de-DE": "Scheck (Vorkasse)",
+            "en-GB": "Check in advance"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "Check in advance",
+          "x-odta": "schema:paymentAccepted=gr:CheckInAdvance"
+        },
+        {
+          "id": "01a21000-8800-7bd8-b35b-dfbe03d285da",
+          "name": {
+            "de-DE": "Nachnahme",
+            "en-GB": "Cash on delivery"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "Cash on delivery",
+          "x-odta": "schema:paymentAccepted=gr:COD"
+        },
+        {
+          "id": "01a21000-8800-79d8-a54e-d9ae748d1d1e",
+          "name": {
+            "de-DE": "Lastschrift",
+            "en-GB": "Direct debit"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "Direct debit",
+          "x-odta": "schema:paymentAccepted=gr:DirectDebit"
+        },
+        {
+          "id": "01a21000-8800-782f-b05d-6b28e5644764",
+          "name": {
+            "de-DE": "Google Checkout",
+            "en-GB": "Google Checkout"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "Google Checkout",
+          "x-odta": "schema:paymentAccepted=gr:GoogleCheckout"
+        },
+        {
+          "id": "01a21000-8800-7366-a11c-28196b149f26",
+          "name": {
+            "de-DE": "PayPal",
+            "en-GB": "PayPal"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "PayPal",
+          "x-odta": "schema:paymentAccepted=gr:PayPal"
+        },
+        {
+          "id": "01a21000-8800-77a8-a34f-6ee5d7cba9e4",
+          "name": {
+            "de-DE": "PaySwarm",
+            "en-GB": "PaySwarm"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "PaySwarm",
+          "x-odta": "schema:paymentAccepted=gr:PaySwarm"
+        },
+        {
+          "id": "01a21000-8800-7571-aaaf-a8350b13ce1c",
+          "name": {
+            "de-DE": "American Express",
+            "en-GB": "American Express"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "American Express",
+          "x-odta": "schema:paymentAccepted=gr:AmericanExpress"
+        },
+        {
+          "id": "01a21000-8800-7cc9-9e0d-25c9d3ac0226",
+          "name": {
+            "de-DE": "Diners Club",
+            "en-GB": "Diners Club"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "Diners Club",
+          "x-odta": "schema:paymentAccepted=gr:DinersClub"
+        },
+        {
+          "id": "01a21000-8800-714f-b9ed-e0d6e0edf68d",
+          "name": {
+            "de-DE": "Discover",
+            "en-GB": "Discover"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "Discover",
+          "x-odta": "schema:paymentAccepted=gr:Discover"
+        },
+        {
+          "id": "01a21000-8800-7590-8613-18ef0b14f7bb",
+          "name": {
+            "de-DE": "JCB",
+            "en-GB": "JCB"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "JCB",
+          "x-odta": "schema:paymentAccepted=gr:JCB"
+        },
+        {
+          "id": "01a21000-8800-76ae-aeae-075a5855b74c",
+          "name": {
+            "de-DE": "Mastercard",
+            "en-GB": "Mastercard"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "Mastercard",
+          "x-odta": "schema:paymentAccepted=gr:MasterCard"
+        },
+        {
+          "id": "01a21000-8800-763c-8960-ba0fe2871bdb",
+          "name": {
+            "de-DE": "Visa",
+            "en-GB": "Visa"
+          },
+          "schemaOrg": "paymentAccepted",
+          "schemaOrgValue": "Visa",
+          "x-odta": "schema:paymentAccepted=gr:VISA"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-71ae-8cc5-3f59cd1ae16e",
+      "name": {
+        "de-DE": "Unterkunftsthemen",
+        "en-GB": "Lodging themes"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-75d8-a5be-856f894e4bf8",
+          "name": {
+            "de-DE": "Hochzeit",
+            "en-GB": "Wedding"
+          },
+          "x-odta": "odta:theme=odta:Wedding"
+        },
+        {
+          "id": "01a21000-8800-7ae7-b7c8-8b9e91ef640f",
+          "name": {
+            "de-DE": "Tagung",
+            "en-GB": "Convention"
+          },
+          "x-odta": "odta:theme=odta:Convention"
+        },
+        {
+          "id": "01a21000-8800-7aa4-acde-b1d5fef23827",
+          "name": {
+            "de-DE": "Unternehmen",
+            "en-GB": "Corporate"
+          },
+          "x-odta": "odta:theme=odta:Corporate"
+        },
+        {
+          "id": "01a21000-8800-7d50-8849-ae7232c79116",
+          "name": {
+            "de-DE": "Freizeit",
+            "en-GB": "Leisure"
+          },
+          "x-odta": "odta:theme=odta:Leisure"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-78c8-b9c1-b4247d84ba7b",
+      "name": {
+        "de-DE": "Veranstaltungsthemen",
+        "en-GB": "Event themes"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-797c-9a9a-b999cd13e0ff",
+          "name": {
+            "de-DE": "Kunst",
+            "en-GB": "Art"
+          },
+          "x-odta": "odta:theme=odta:Art"
+        },
+        {
+          "id": "01a21000-8800-7f9c-9805-efe19f00d243",
+          "name": {
+            "de-DE": "60s-Musik",
+            "en-GB": "60’s music"
+          },
+          "x-odta": "odta:theme=odta:60sMusic"
+        },
+        {
+          "id": "01a21000-8800-7732-a8e6-ecc2a68d411b",
+          "name": {
+            "de-DE": "70s-Musik",
+            "en-GB": "70’s music"
+          },
+          "x-odta": "odta:theme=odta:70sMusic"
+        },
+        {
+          "id": "01a21000-8800-7def-a802-eeed8efab405",
+          "name": {
+            "de-DE": "80s-Musik",
+            "en-GB": "80’s music"
+          },
+          "x-odta": "odta:theme=odta:80sMusic"
+        },
+        {
+          "id": "01a21000-8800-7ae2-8762-19cfa417537e",
+          "name": {
+            "de-DE": "90s-Musik",
+            "en-GB": "90’s music"
+          },
+          "x-odta": "odta:theme=odta:90sMusic"
+        },
+        {
+          "id": "01a21000-8800-757d-9fa9-5b987b8b1cf3",
+          "name": {
+            "de-DE": "Acapella",
+            "en-GB": "Acapella"
+          },
+          "x-odta": "odta:theme=odta:Acapella"
+        },
+        {
+          "id": "01a21000-8800-74ca-8999-eeb307b16017",
+          "name": {
+            "de-DE": "Alternative",
+            "en-GB": "Alternative"
+          },
+          "x-odta": "odta:theme=odta:Alternative"
+        },
+        {
+          "id": "01a21000-8800-72b8-99d4-1002310a4049",
+          "name": {
+            "de-DE": "Blues",
+            "en-GB": "Blues"
+          },
+          "x-odta": "odta:theme=odta:Blues"
+        },
+        {
+          "id": "01a21000-8800-79c7-92ae-0d4d30c739d2",
+          "name": {
+            "de-DE": "Chanson",
+            "en-GB": "Chanson"
+          },
+          "x-odta": "odta:theme=odta:Chanson"
+        },
+        {
+          "id": "01a21000-8800-75bf-a79f-4c6c1d2716d5",
+          "name": {
+            "de-DE": "Chillout",
+            "en-GB": "Chillout"
+          },
+          "x-odta": "odta:theme=odta:Chillout"
+        },
+        {
+          "id": "01a21000-8800-7844-b06e-0cbd61d08341",
+          "name": {
+            "de-DE": "Weihnachten",
+            "en-GB": "Christmas"
+          },
+          "x-odta": "odta:theme=odta:Christmas"
+        },
+        {
+          "id": "01a21000-8800-7ad7-8865-cade0a169a32",
+          "name": {
+            "de-DE": "Wettbewerb",
+            "en-GB": "Competition"
+          },
+          "x-odta": "odta:theme=odta:Competition"
+        },
+        {
+          "id": "01a21000-8800-7f0e-8054-17a995c7e466",
+          "name": {
+            "de-DE": "Country",
+            "en-GB": "Country"
+          },
+          "x-odta": "odta:theme=odta:Country"
+        },
+        {
+          "id": "01a21000-8800-7f64-b189-3f407cf33e82",
+          "name": {
+            "de-DE": "Kultur",
+            "en-GB": "Culture"
+          },
+          "x-odta": "odta:theme=odta:Culture"
+        },
+        {
+          "id": "01a21000-8800-72d1-8a9f-d906fc6e34a3",
+          "name": {
+            "de-DE": "Dancehall",
+            "en-GB": "Dancehall"
+          },
+          "x-odta": "odta:theme=odta:Dancehall"
+        },
+        {
+          "id": "01a21000-8800-770d-9e3d-68b6781fbe86",
+          "name": {
+            "de-DE": "Mitmach-Event",
+            "en-GB": "Active Participation"
+          },
+          "x-odta": "odta:theme=odta:ActiveParticipation"
+        },
+        {
+          "id": "01a21000-8800-73a6-b4e8-7865684ec6d1",
+          "name": {
+            "de-DE": "Design",
+            "en-GB": "Design"
+          },
+          "x-odta": "odta:theme=odta:Design"
+        },
+        {
+          "id": "01a21000-8800-74a0-b7c2-44dc5285911f",
+          "name": {
+            "de-DE": "Drum and Bass",
+            "en-GB": "Drum and bass music"
+          },
+          "x-odta": "odta:theme=odta:DrumAndBassMusic"
+        },
+        {
+          "id": "01a21000-8800-7e55-8e11-56e969fb97b3",
+          "name": {
+            "de-DE": "Ostern",
+            "en-GB": "Easter"
+          },
+          "x-odta": "odta:theme=odta:Easter"
+        },
+        {
+          "id": "01a21000-8800-7d55-a31c-4b33e67a2972",
+          "name": {
+            "de-DE": "Electro-Musik",
+            "en-GB": "Electro"
+          },
+          "x-odta": "odta:theme=odta:ElectroMusic"
+        },
+        {
+          "id": "01a21000-8800-7389-9d20-dd3cdf847b50",
+          "name": {
+            "de-DE": "Familie",
+            "en-GB": "Family"
+          },
+          "x-odta": "odta:theme=odta:Family"
+        },
+        {
+          "id": "01a21000-8800-72c3-ace7-33c0513f0eb0",
+          "name": {
+            "de-DE": "Mode",
+            "en-GB": "Fashion"
+          },
+          "x-odta": "odta:theme=odta:Fashion"
+        },
+        {
+          "id": "01a21000-8800-70f5-ac79-d9b0da29464e",
+          "name": {
+            "de-DE": "Folk",
+            "en-GB": "Folk"
+          },
+          "x-odta": "odta:theme=odta:Folk"
+        },
+        {
+          "id": "01a21000-8800-7a00-aa77-1590ffabb459",
+          "name": {
+            "de-DE": "Volkskunde",
+            "en-GB": "Folklore"
+          },
+          "x-odta": "odta:theme=odta:Folklore"
+        },
+        {
+          "id": "01a21000-8800-7996-97d2-26f655cce827",
+          "name": {
+            "de-DE": "Geographie",
+            "en-GB": "Geography"
+          },
+          "x-odta": "odta:theme=odta:Geography"
+        },
+        {
+          "id": "01a21000-8800-7443-9504-7b30a8152998",
+          "name": {
+            "de-DE": "Goa-Musik",
+            "en-GB": "Goa"
+          },
+          "x-odta": "odta:theme=odta:GoaMusic"
+        },
+        {
+          "id": "01a21000-8800-7638-89fe-358906600429",
+          "name": {
+            "de-DE": "Gospel",
+            "en-GB": "Gospel"
+          },
+          "x-odta": "odta:theme=odta:Gospel"
+        },
+        {
+          "id": "01a21000-8800-70e2-9537-1f953e73eaa9",
+          "name": {
+            "de-DE": "Helloween",
+            "en-GB": "Halloween"
+          },
+          "x-odta": "odta:theme=odta:Halloween"
+        },
+        {
+          "id": "01a21000-8800-7452-9dfc-0f41a832fdec",
+          "name": {
+            "de-DE": "Hardcore",
+            "en-GB": "Hardcore"
+          },
+          "x-odta": "odta:theme=odta:Hardcore"
+        },
+        {
+          "id": "01a21000-8800-7fb9-8e2f-e143718c25c8",
+          "name": {
+            "de-DE": "Hardstyle",
+            "en-GB": "Hardstyle"
+          },
+          "x-odta": "odta:theme=odta:Hardstyle"
+        },
+        {
+          "id": "01a21000-8800-74b9-8087-fa143c8971fd",
+          "name": {
+            "de-DE": "Gesundheit",
+            "en-GB": "Health"
+          },
+          "x-odta": "odta:theme=odta:Health"
+        },
+        {
+          "id": "01a21000-8800-72f4-aebd-b302cbac157f",
+          "name": {
+            "de-DE": "Hip Hop",
+            "en-GB": "Hip Hop"
+          },
+          "x-odta": "odta:theme=odta:HipHop"
+        },
+        {
+          "id": "01a21000-8800-7217-b078-c57ba206d1fd",
+          "name": {
+            "de-DE": "Geschichte",
+            "en-GB": "History"
+          },
+          "x-odta": "odta:theme=odta:History"
+        },
+        {
+          "id": "01a21000-8800-73b4-9d04-a0803c158571",
+          "name": {
+            "de-DE": "House-Musik",
+            "en-GB": "House"
+          },
+          "x-odta": "odta:theme=odta:Housec"
+        },
+        {
+          "id": "01a21000-8800-7f65-871f-a60a83c7a961",
+          "name": {
+            "de-DE": "Indie",
+            "en-GB": "Indie"
+          },
+          "x-odta": "odta:theme=odta:Indie"
+        },
+        {
+          "id": "01a21000-8800-7aaa-b554-810b64fd7a27",
+          "name": {
+            "de-DE": "Jazz",
+            "en-GB": "Jazz"
+          },
+          "x-odta": "odta:theme=odta:Jazz"
+        },
+        {
+          "id": "01a21000-8800-738d-bd46-4987c13e7a93",
+          "name": {
+            "de-DE": "Klassik",
+            "en-GB": "Klassik"
+          },
+          "x-odta": "odta:theme=odta:Klassik"
+        },
+        {
+          "id": "01a21000-8800-701a-ab79-d1a146d54728",
+          "name": {
+            "de-DE": "Literatur",
+            "en-GB": "Literature"
+          },
+          "x-odta": "odta:theme=odta:Literature"
+        },
+        {
+          "id": "01a21000-8800-7390-9377-525973799dcd",
+          "name": {
+            "de-DE": "Lounge",
+            "en-GB": "Lounge"
+          },
+          "x-odta": "odta:theme=odta:Lounge"
+        },
+        {
+          "id": "01a21000-8800-7828-a253-78209d7a6ccd",
+          "name": {
+            "de-DE": "Maritim",
+            "en-GB": "Maritime"
+          },
+          "x-odta": "odta:theme=odta:Maritime"
+        },
+        {
+          "id": "01a21000-8800-7847-8800-3a6855ecdd6d",
+          "name": {
+            "de-DE": "Medien",
+            "en-GB": "Media"
+          },
+          "x-odta": "odta:theme=odta:Media"
+        },
+        {
+          "id": "01a21000-8800-7efb-91b9-0f46545a87de",
+          "name": {
+            "de-DE": "Metal",
+            "en-GB": "Metal"
+          },
+          "x-odta": "odta:theme=odta:Metal"
+        },
+        {
+          "id": "01a21000-8800-723c-868c-e90653458e70",
+          "name": {
+            "de-DE": "Musik",
+            "en-GB": "Music"
+          },
+          "x-odta": "odta:theme=odta:Music"
+        },
+        {
+          "id": "01a21000-8800-78c1-9d1f-260b01f7b5cb",
+          "name": {
+            "de-DE": "Natur und Umwelt",
+            "en-GB": "Nature and environment"
+          },
+          "x-odta": "odta:theme=odta:NatureAndEnvironment"
+        },
+        {
+          "id": "01a21000-8800-7b7f-9d35-ac33cdc6a31b",
+          "name": {
+            "de-DE": "Silvester",
+            "en-GB": "New year’s eve"
+          },
+          "x-odta": "odta:theme=odta:NewYearsEve"
+        },
+        {
+          "id": "01a21000-8800-7e14-9ead-c47465fa5000",
+          "name": {
+            "de-DE": "Nachtleben",
+            "en-GB": "Night life"
+          },
+          "x-odta": "odta:theme=odta:NightLife"
+        },
+        {
+          "id": "01a21000-8800-7287-a6ca-b42277955889",
+          "name": {
+            "de-DE": "Ernährung",
+            "en-GB": "Nutrition"
+          },
+          "x-odta": "odta:theme=odta:Nutrition"
+        },
+        {
+          "id": "01a21000-8800-7388-9c31-381aec0bec65",
+          "name": {
+            "de-DE": "Oktoberfest",
+            "en-GB": "Oktoberfest"
+          },
+          "x-odta": "odta:theme=odta:Oktoberfest"
+        },
+        {
+          "id": "01a21000-8800-73ce-99a0-e3df05cd068e",
+          "name": {
+            "de-DE": "Percussion",
+            "en-GB": "Percussion"
+          },
+          "x-odta": "odta:theme=odta:Percussion"
+        },
+        {
+          "id": "01a21000-8800-7a0a-8b77-029f94a20ece",
+          "name": {
+            "de-DE": "Politik",
+            "en-GB": "Politics"
+          },
+          "x-odta": "odta:theme=odta:Politics"
+        },
+        {
+          "id": "01a21000-8800-77d6-a9a7-892a0db2288c",
+          "name": {
+            "de-DE": "Pop-Musik",
+            "en-GB": "Pop"
+          },
+          "x-odta": "odta:theme=odta:Pop"
+        },
+        {
+          "id": "01a21000-8800-7798-9d1a-03b3d2d4b83b",
+          "name": {
+            "de-DE": "Psytrance",
+            "en-GB": "Psytrance"
+          },
+          "x-odta": "odta:theme=odta:Psytrance"
+        },
+        {
+          "id": "01a21000-8800-7e50-9650-ab4134b5564f",
+          "name": {
+            "de-DE": "Punkrock",
+            "en-GB": "Punkrock"
+          },
+          "x-odta": "odta:theme=odta:Punkrock"
+        },
+        {
+          "id": "01a21000-8800-7eb4-8406-55037dcfbb08",
+          "name": {
+            "de-DE": "Reggae",
+            "en-GB": "Reggae"
+          },
+          "x-odta": "odta:theme=odta:Reggae"
+        },
+        {
+          "id": "01a21000-8800-7e1b-acfc-302d0650e846",
+          "name": {
+            "de-DE": "Sakralmusik",
+            "en-GB": "Religious"
+          },
+          "x-odta": "odta:theme=odta:Religious"
+        },
+        {
+          "id": "01a21000-8800-78af-8a07-fed747ce4198",
+          "name": {
+            "de-DE": "R&B",
+            "en-GB": "R&B"
+          },
+          "x-odta": "odta:theme=odta:RnB"
+        },
+        {
+          "id": "01a21000-8800-7bdd-a29d-52c3065ab681",
+          "name": {
+            "de-DE": "Rock",
+            "en-GB": "Rock"
+          },
+          "x-odta": "odta:theme=odta:Rock"
+        },
+        {
+          "id": "01a21000-8800-71d5-84f4-c3da52ce3d49",
+          "name": {
+            "de-DE": "Schlager",
+            "en-GB": "Schlager Music"
+          },
+          "x-odta": "odta:theme=odta:Schlager"
+        },
+        {
+          "id": "01a21000-8800-705a-be04-82996bc2f858",
+          "name": {
+            "de-DE": "Naturwissenschaften",
+            "en-GB": "Science"
+          },
+          "x-odta": "odta:theme=odta:Science"
+        },
+        {
+          "id": "01a21000-8800-7ffb-a6a3-8ab04c40fd3f",
+          "name": {
+            "de-DE": "Singer/Songwriter",
+            "en-GB": "Singer-songwriter"
+          },
+          "x-odta": "odta:theme=odta:SingerSongwriter"
+        },
+        {
+          "id": "01a21000-8800-7b98-9c15-f51de471d207",
+          "name": {
+            "de-DE": "Ska",
+            "en-GB": "Ska"
+          },
+          "x-odta": "odta:theme=odta:Ska"
+        },
+        {
+          "id": "01a21000-8800-731d-b631-5c6eb68ccf33",
+          "name": {
+            "de-DE": "Soziales",
+            "en-GB": "Social"
+          },
+          "x-odta": "odta:theme=odta:Social"
+        },
+        {
+          "id": "01a21000-8800-789b-ad4d-96e3c1404a9a",
+          "name": {
+            "de-DE": "Gesellschaft",
+            "en-GB": "Society"
+          },
+          "x-odta": "odta:theme=odta:Society"
+        },
+        {
+          "id": "01a21000-8800-7fba-a8dd-2d325234289f",
+          "name": {
+            "de-DE": "Spiritual",
+            "en-GB": "Spiritual music"
+          },
+          "x-odta": "odta:theme=odta:Spiritual"
+        },
+        {
+          "id": "01a21000-8800-7f45-86ef-8805034ca932",
+          "name": {
+            "de-DE": "Sport",
+            "en-GB": "Sports"
+          },
+          "x-odta": "odta:theme=odta:Sports"
+        },
+        {
+          "id": "01a21000-8800-7d9e-b01a-d43c00d49130",
+          "name": {
+            "de-DE": "Swing",
+            "en-GB": "Swing"
+          },
+          "x-odta": "odta:theme=odta:Swing"
+        },
+        {
+          "id": "01a21000-8800-7f9f-9596-b5b1fea8c1f4",
+          "name": {
+            "de-DE": "Technologie",
+            "en-GB": "Technology"
+          },
+          "x-odta": "odta:theme=odta:Technology"
+        },
+        {
+          "id": "01a21000-8800-7e1a-a05a-618800c2145b",
+          "name": {
+            "de-DE": "Techno",
+            "en-GB": "Techno"
+          },
+          "x-odta": "odta:theme=odta:Techno"
+        },
+        {
+          "id": "01a21000-8800-787f-8d97-8b73dbd134f1",
+          "name": {
+            "de-DE": "Tradition & Brauchtum",
+            "en-GB": "Traditional"
+          },
+          "x-odta": "odta:theme=odta:Traditional"
+        },
+        {
+          "id": "01a21000-8800-7632-8ae8-68db9e36fba6",
+          "name": {
+            "de-DE": "Reisen",
+            "en-GB": "Travel"
+          },
+          "x-odta": "odta:theme=odta:Travel"
+        },
+        {
+          "id": "01a21000-8800-711f-889b-d1caa78a423f",
+          "name": {
+            "de-DE": "Urban-Musik",
+            "en-GB": "Urban"
+          },
+          "x-odta": "odta:theme=odta:Urban"
+        },
+        {
+          "id": "01a21000-8800-722c-abd5-a8888a06cbba",
+          "name": {
+            "de-DE": "Volksmusik",
+            "en-GB": "Folk Music"
+          },
+          "x-odta": "odta:theme=odta:Folkmusic"
+        },
+        {
+          "id": "01a21000-8800-7731-8f08-585abcb442b0",
+          "name": {
+            "de-DE": "Wellness",
+            "en-GB": "Wellness"
+          },
+          "x-odta": "odta:theme=odta:Wellness"
+        },
+        {
+          "id": "01a21000-8800-733d-8852-15fbc916da4c",
+          "name": {
+            "de-DE": "Weltmusik",
+            "en-GB": "World music"
+          },
+          "x-odta": "odta:theme=odta:WorldMusic"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-7640-97bb-b506aa279e8d",
+      "name": {
+        "de-DE": "Museumsthemen",
+        "en-GB": "Museum themes"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-7952-960a-bdcfa32a61c9",
+          "name": {
+            "de-DE": "Archäologie",
+            "en-GB": "Archeology"
+          },
+          "x-odta": "odta:theme=odta:Archeology"
+        },
+        {
+          "id": "01a21000-8800-703f-9205-8d873590f7b9",
+          "name": {
+            "de-DE": "Ethnologie",
+            "en-GB": "Ethnology"
+          },
+          "x-odta": "odta:theme=odta:Ethnology"
+        },
+        {
+          "id": "01a21000-8800-7b41-ba19-0171bc58cd15",
+          "name": {
+            "de-DE": "Geschichte",
+            "en-GB": "History"
+          },
+          "x-odta": "odta:theme=odta:History"
+        },
+        {
+          "id": "01a21000-8800-7be0-977e-ac0afe028d3e",
+          "name": {
+            "de-DE": "Naturwissenschaften",
+            "en-GB": "Science"
+          },
+          "x-odta": "odta:theme=odta:Science"
+        },
+        {
+          "id": "01a21000-8800-75c0-9644-f2cab3eb522c",
+          "name": {
+            "de-DE": "Technik",
+            "en-GB": "Technical"
+          },
+          "x-odta": "odta:theme=odta:Technical"
+        },
+        {
+          "id": "01a21000-8800-7085-883d-912a22db69a3",
+          "name": {
+            "de-DE": "Kunst",
+            "en-GB": "Art"
+          },
+          "x-odta": "odta:theme=odta:Art"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-77b7-9614-88f2cdda280f",
+      "name": {
+        "de-DE": "Zugang (Höhle, Bergwerk)",
+        "en-GB": "Access modality"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-7372-aed4-2ec8eefe813c",
+          "name": {
+            "de-DE": "Fußweg",
+            "en-GB": "Footpath"
+          },
+          "x-odta": "odta:accessModality=odta:Footpath"
+        },
+        {
+          "id": "01a21000-8800-70c5-884c-f3b98877ceaa",
+          "name": {
+            "de-DE": "Stollenbahn",
+            "en-GB": "Tunnel railway"
+          },
+          "x-odta": "odta:accessModality=odta:TunnelRailway"
+        },
+        {
+          "id": "01a21000-8800-7eb2-9d3f-f85767f6d75f",
+          "name": {
+            "de-DE": "Aufzug",
+            "en-GB": "Lift"
+          },
+          "x-odta": "odta:accessModality=odta:Lift"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-7083-a100-8e91443660b6",
+      "name": {
+        "de-DE": "Veranstaltungsort-Themen",
+        "en-GB": "Event venue themes"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-70ce-8e82-3e7c3a373ed4",
+          "name": {
+            "de-DE": "Historisch",
+            "en-GB": "Historic"
+          },
+          "x-odta": "odta:theme=odta:Historic"
+        },
+        {
+          "id": "01a21000-8800-7051-8fde-8a5d6e5ace25",
+          "name": {
+            "de-DE": "Modern",
+            "en-GB": "Modern"
+          },
+          "x-odta": "odta:theme=odta:Modern"
+        },
+        {
+          "id": "01a21000-8800-7c4c-a843-6d3dfd333276",
+          "name": {
+            "de-DE": "Am Wasser",
+            "en-GB": "By the water"
+          },
+          "x-odta": "odta:theme=odta:ByTheWater"
+        },
+        {
+          "id": "01a21000-8800-7405-bf27-7f1a4763fbfb",
+          "name": {
+            "de-DE": "Im Grünen",
+            "en-GB": "In the green"
+          },
+          "x-odta": "odta:theme=odta:InTheGreen"
+        },
+        {
+          "id": "01a21000-8800-7b6b-91f9-3d5049669ba5",
+          "name": {
+            "de-DE": "Mit Aussicht",
+            "en-GB": "With view"
+          },
+          "x-odta": "odta:theme=odta:WithView"
+        },
+        {
+          "id": "01a21000-8800-7155-9f99-70475a9d718b",
+          "name": {
+            "de-DE": "Urban",
+            "en-GB": "Urban"
+          },
+          "x-odta": "odta:theme=odta:Urban"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-72d1-a158-ce3a4caf17eb",
+      "name": {
+        "de-DE": "Medizinische Fachrichtungen",
+        "en-GB": "Medical specialties"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-7c08-8946-1af5feb82a44",
+          "name": {
+            "de-DE": "Öffentliches Gesundheitswesen",
+            "en-GB": "Public health"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "PublicHealth",
+          "x-odta": "schema:medicalSpecialty=schema:PublicHealth"
+        },
+        {
+          "id": "01a21000-8800-7501-bd6e-656da1ac7763",
+          "name": {
+            "de-DE": "Ernährungsmedizin",
+            "en-GB": "Diet nutrition"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "DietNutrition",
+          "x-odta": "schema:medicalSpecialty=schema:DietNutrition"
+        },
+        {
+          "id": "01a21000-8800-7a4a-9115-bf8adeb588e6",
+          "name": {
+            "de-DE": "Rheumatologie",
+            "en-GB": "Rheumatologic"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Rheumatologic",
+          "x-odta": "schema:medicalSpecialty=schema:Rheumatologic"
+        },
+        {
+          "id": "01a21000-8800-7b0b-9d8b-a5ac8f579d76",
+          "name": {
+            "de-DE": "Gastroenterologie",
+            "en-GB": "Gastroenterologic"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Gastroenterologic",
+          "x-odta": "schema:medicalSpecialty=schema:Gastroenterologic"
+        },
+        {
+          "id": "01a21000-8800-7826-9836-eacc3f844840",
+          "name": {
+            "de-DE": "Endokrinologie",
+            "en-GB": "Endocrine"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Endocrine",
+          "x-odta": "schema:medicalSpecialty=schema:Endocrine"
+        },
+        {
+          "id": "01a21000-8800-7ad8-82ad-a75224d72198",
+          "name": {
+            "de-DE": "Dermatologie",
+            "en-GB": "Dermatology"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Dermatology",
+          "x-odta": "schema:medicalSpecialty=schema:Dermatology"
+        },
+        {
+          "id": "01a21000-8800-7d72-95b9-56098812e9ac",
+          "name": {
+            "de-DE": "Chirurgie",
+            "en-GB": "Surgical"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Surgical",
+          "x-odta": "schema:medicalSpecialty=schema:Surgical"
+        },
+        {
+          "id": "01a21000-8800-7de1-8e4e-2c55a14a7d11",
+          "name": {
+            "de-DE": "Optometrie",
+            "en-GB": "Optometric"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Optometric",
+          "x-odta": "schema:medicalSpecialty=schema:Optometric"
+        },
+        {
+          "id": "01a21000-8800-7027-b21c-ba33df3c4128",
+          "name": {
+            "de-DE": "Humangenetik",
+            "en-GB": "Genetic"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Genetic",
+          "x-odta": "schema:medicalSpecialty=schema:Genetic"
+        },
+        {
+          "id": "01a21000-8800-75b9-b2a5-9a8bc6860bed",
+          "name": {
+            "de-DE": "Atemtherapie",
+            "en-GB": "Respiratory therapy"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "RespiratoryTherapy",
+          "x-odta": "schema:medicalSpecialty=schema:RespiratoryTherapy"
+        },
+        {
+          "id": "01a21000-8800-7138-8197-ea7a935471f4",
+          "name": {
+            "de-DE": "Toxikologie",
+            "en-GB": "Toxicologic"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Toxicologic",
+          "x-odta": "schema:medicalSpecialty=schema:Toxicologic"
+        },
+        {
+          "id": "01a21000-8800-7bb4-8fd9-3f124d707e02",
+          "name": {
+            "de-DE": "Allgemeinmedizin",
+            "en-GB": "Primary care"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "PrimaryCare",
+          "x-odta": "schema:medicalSpecialty=schema:PrimaryCare"
+        },
+        {
+          "id": "01a21000-8800-7e29-812c-3ccdb2288461",
+          "name": {
+            "de-DE": "Podologie",
+            "en-GB": "Podiatric"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Podiatric",
+          "x-odta": "schema:medicalSpecialty=schema:Podiatric"
+        },
+        {
+          "id": "01a21000-8800-7a04-b71a-c301b6704a16",
+          "name": {
+            "de-DE": "Hebammenhilfe",
+            "en-GB": "Midwifery"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Midwifery",
+          "x-odta": "schema:medicalSpecialty=schema:Midwifery"
+        },
+        {
+          "id": "01a21000-8800-77bc-a536-5a6a0364399e",
+          "name": {
+            "de-DE": "Logopädie",
+            "en-GB": "Speech pathology"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "SpeechPathology",
+          "x-odta": "schema:medicalSpecialty=schema:SpeechPathology"
+        },
+        {
+          "id": "01a21000-8800-7ce5-9c7a-247552781f20",
+          "name": {
+            "de-DE": "Urologie",
+            "en-GB": "Urologic"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Urologic",
+          "x-odta": "schema:medicalSpecialty=schema:Urologic"
+        },
+        {
+          "id": "01a21000-8800-70be-acb2-729ae92983ac",
+          "name": {
+            "de-DE": "Kardiologie",
+            "en-GB": "Cardiovascular"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Cardiovascular",
+          "x-odta": "schema:medicalSpecialty=schema:Cardiovascular"
+        },
+        {
+          "id": "01a21000-8800-7cbd-b6e2-afcfc8e10086",
+          "name": {
+            "de-DE": "Gynäkologie",
+            "en-GB": "Gynecologic"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Gynecologic",
+          "x-odta": "schema:medicalSpecialty=schema:Gynecologic"
+        },
+        {
+          "id": "01a21000-8800-7fbf-81f5-aef47aee32ad",
+          "name": {
+            "de-DE": "Physiotherapie",
+            "en-GB": "Physiotherapy"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Physiotherapy",
+          "x-odta": "schema:medicalSpecialty=schema:Physiotherapy"
+        },
+        {
+          "id": "01a21000-8800-7fd6-b546-b4327f9a0795",
+          "name": {
+            "de-DE": "Hämatologie",
+            "en-GB": "Hematologic"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Hematologic",
+          "x-odta": "schema:medicalSpecialty=schema:Hematologic"
+        },
+        {
+          "id": "01a21000-8800-7bba-be84-5962728d4c9d",
+          "name": {
+            "de-DE": "Gemeindegesundheit",
+            "en-GB": "Community health"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "CommunityHealth",
+          "x-odta": "schema:medicalSpecialty=schema:CommunityHealth"
+        },
+        {
+          "id": "01a21000-8800-7fe0-aba9-18f3b1bbea4f",
+          "name": {
+            "de-DE": "Geriatrie",
+            "en-GB": "Geriatric"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Geriatric",
+          "x-odta": "schema:medicalSpecialty=schema:Geriatric"
+        },
+        {
+          "id": "01a21000-8800-7028-a3b9-ad20551939bf",
+          "name": {
+            "de-DE": "Anästhesie",
+            "en-GB": "Anesthesia"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Anesthesia",
+          "x-odta": "schema:medicalSpecialty=schema:Anesthesia"
+        },
+        {
+          "id": "01a21000-8800-758d-a723-22b0a2618b0c",
+          "name": {
+            "de-DE": "Orthopädie",
+            "en-GB": "Musculoskeletal"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Musculoskeletal",
+          "x-odta": "schema:medicalSpecialty=schema:Musculoskeletal"
+        },
+        {
+          "id": "01a21000-8800-7234-a12c-7feadf4a7cd7",
+          "name": {
+            "de-DE": "Pharmazie",
+            "en-GB": "Pharmacy specialty"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "PharmacySpecialty",
+          "x-odta": "schema:medicalSpecialty=schema:PharmacySpecialty"
+        },
+        {
+          "id": "01a21000-8800-7a60-b6cc-c06df5f0bedc",
+          "name": {
+            "de-DE": "Pflege",
+            "en-GB": "Nursing"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Nursing",
+          "x-odta": "schema:medicalSpecialty=schema:Nursing"
+        },
+        {
+          "id": "01a21000-8800-7ade-879e-6f37051c7b56",
+          "name": {
+            "de-DE": "Pneumologie",
+            "en-GB": "Pulmonary"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Pulmonary",
+          "x-odta": "schema:medicalSpecialty=schema:Pulmonary"
+        },
+        {
+          "id": "01a21000-8800-7c69-8d5f-28caa0299ec3",
+          "name": {
+            "de-DE": "Hautheilkunde",
+            "en-GB": "Dermatologic"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Dermatologic",
+          "x-odta": "schema:medicalSpecialty=schema:Dermatologic"
+        },
+        {
+          "id": "01a21000-8800-7bd0-a168-d79b8a22431e",
+          "name": {
+            "de-DE": "Radiologie",
+            "en-GB": "Radiography"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Radiography",
+          "x-odta": "schema:medicalSpecialty=schema:Radiography"
+        },
+        {
+          "id": "01a21000-8800-7991-bb0a-6ff33d7863c2",
+          "name": {
+            "de-DE": "Hals-Nasen-Ohren-Heilkunde",
+            "en-GB": "Otolaryngologic"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Otolaryngologic",
+          "x-odta": "schema:medicalSpecialty=schema:Otolaryngologic"
+        },
+        {
+          "id": "01a21000-8800-7c5c-84f9-5caf7809b296",
+          "name": {
+            "de-DE": "Notfallmedizin",
+            "en-GB": "Emergency"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Emergency",
+          "x-odta": "schema:medicalSpecialty=schema:Emergency"
+        },
+        {
+          "id": "01a21000-8800-7651-a3f7-47f77e745cdc",
+          "name": {
+            "de-DE": "Pathologie",
+            "en-GB": "Pathology"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Pathology",
+          "x-odta": "schema:medicalSpecialty=schema:Pathology"
+        },
+        {
+          "id": "01a21000-8800-76c2-9c2f-6c0b8466f663",
+          "name": {
+            "de-DE": "Neurologie",
+            "en-GB": "Neurologic"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Neurologic",
+          "x-odta": "schema:medicalSpecialty=schema:Neurologic"
+        },
+        {
+          "id": "01a21000-8800-724a-b306-f51ae6c3a1d0",
+          "name": {
+            "de-DE": "Psychiatrie",
+            "en-GB": "Psychiatric"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Psychiatric",
+          "x-odta": "schema:medicalSpecialty=schema:Psychiatric"
+        },
+        {
+          "id": "01a21000-8800-751c-af5c-990e695cab36",
+          "name": {
+            "de-DE": "Plastische Chirurgie",
+            "en-GB": "Plastic surgery"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "PlasticSurgery",
+          "x-odta": "schema:medicalSpecialty=schema:PlasticSurgery"
+        },
+        {
+          "id": "01a21000-8800-747f-b224-789766d69a84",
+          "name": {
+            "de-DE": "Zahnmedizin",
+            "en-GB": "Dentistry"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Dentistry",
+          "x-odta": "schema:medicalSpecialty=schema:Dentistry"
+        },
+        {
+          "id": "01a21000-8800-74af-83ac-6376a3571d27",
+          "name": {
+            "de-DE": "Onkologie",
+            "en-GB": "Oncologic"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Oncologic",
+          "x-odta": "schema:medicalSpecialty=schema:Oncologic"
+        },
+        {
+          "id": "01a21000-8800-7138-bb38-79ab8fa338ef",
+          "name": {
+            "de-DE": "Nephrologie",
+            "en-GB": "Renal"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Renal",
+          "x-odta": "schema:medicalSpecialty=schema:Renal"
+        },
+        {
+          "id": "01a21000-8800-7831-a6ea-5fe5709fc608",
+          "name": {
+            "de-DE": "Labormedizin",
+            "en-GB": "Laboratory science"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "LaboratoryScience",
+          "x-odta": "schema:medicalSpecialty=schema:LaboratoryScience"
+        },
+        {
+          "id": "01a21000-8800-7e41-9db6-c8e25cbffef4",
+          "name": {
+            "de-DE": "Geburtshilfe",
+            "en-GB": "Obstetric"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Obstetric",
+          "x-odta": "schema:medicalSpecialty=schema:Obstetric"
+        },
+        {
+          "id": "01a21000-8800-73f5-a683-7e8bba0d191f",
+          "name": {
+            "de-DE": "Kinderheilkunde",
+            "en-GB": "Pediatric"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Pediatric",
+          "x-odta": "schema:medicalSpecialty=schema:Pediatric"
+        },
+        {
+          "id": "01a21000-8800-7196-893f-593d889aa8f3",
+          "name": {
+            "de-DE": "Infektiologie",
+            "en-GB": "Infectious"
+          },
+          "schemaOrg": "medicalSpecialty",
+          "schemaOrgValue": "Infectious",
+          "x-odta": "schema:medicalSpecialty=schema:Infectious"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-7296-affd-3f71ae7cd796",
+      "name": {
+        "de-DE": "Natürliche Heilmittel",
+        "en-GB": "Natural remedies"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-7e92-8781-027bbc48d2e0",
+          "name": {
+            "de-DE": "Heilwasser",
+            "en-GB": "Healing Water"
+          },
+          "x-odta": "odta:naturalRemedy=odta:HealingWater"
+        },
+        {
+          "id": "01a21000-8800-76b6-aed0-0fd0436a3a98",
+          "name": {
+            "de-DE": "Sole",
+            "en-GB": "Brine"
+          },
+          "x-odta": "odta:naturalRemedy=odta:Brine"
+        },
+        {
+          "id": "01a21000-8800-725f-98ea-af56aff86276",
+          "name": {
+            "de-DE": "Moor",
+            "en-GB": "Healing moor"
+          },
+          "x-odta": "odta:naturalRemedy=odta:HealingMoor"
+        }
+      ]
+    },
+    {
+      "id": "01a21000-8800-78ab-bb64-b68213373e5d",
+      "name": {
+        "de-DE": "Behandlungsform",
+        "en-GB": "Treatment modality"
+      },
+      "children": [
+        {
+          "id": "01a21000-8800-715c-b564-eb5f967a6c46",
+          "name": {
+            "de-DE": "Ambulant",
+            "en-GB": "Outpatient"
+          },
+          "x-odta": "odta:treatmentModality=odta:Outpatient"
+        },
+        {
+          "id": "01a21000-8800-7635-a326-2f9fe6eddbde",
+          "name": {
+            "de-DE": "Stationär",
+            "en-GB": "Stationary"
+          },
+          "x-odta": "odta:treatmentModality=odta:Stationary"
+        }
+      ]
+    }
+  ],
+  "itemTypes": [
+    {
+      "id": 1,
+      "key": "hotel",
+      "name": {
+        "de-DE": "Unterkunft",
+        "en-GB": "Accommodation"
+      },
+      "x-odta": "https://semantify.it/ds/xVTuYwJrJrfq",
+      "fields": [
+        "star_rating",
+        "audience",
+        "available_language",
+        "award",
+        "checkin_time",
+        "checkout_time",
+        "currencies_accepted",
+        "rooms_single_rooms",
+        "rooms_double_rooms",
+        "rooms_three_bed_rooms",
+        "rooms_multi_bed_rooms",
+        "rooms_suites",
+        "rooms_apartments",
+        "room_count",
+        "price_range",
+        "slogan",
+        "lodging_business_category",
+        "distance_down_town",
+        "distance_nearest_airport",
+        "distance_nearest_bus_parking_lot",
+        "distance_nearest_free_parking_space",
+        "distance_nearest_main_train_station",
+        "distance_nearest_public_parking_space",
+        "distance_nearest_public_transport_infrastructure"
+      ],
+      "blocks": [
+        "geo",
+        "links",
+        "openingHours",
+        "media",
+        "prices"
+      ],
+      "addressKinds": [
+        "location",
+        "contact_person"
+      ],
+      "categories": [
+        "01a21000-8800-7fde-a90f-35f0c374e69a"
+      ],
+      "features": [
+        "01a21000-8800-7e31-97e0-5ece0f0e771c",
+        "01a21000-8800-74bf-a24e-b36de26c7266",
+        "01a21000-8800-7c60-ae78-00aceeacfac5",
+        "01a21000-8800-7756-ad10-63173bd7079a",
+        "01a21000-8800-7198-acfb-f28e093bed70",
+        "01a21000-8800-71ae-8cc5-3f59cd1ae16e"
+      ]
+    },
+    {
+      "id": 2,
+      "key": "event",
+      "name": {
+        "de-DE": "Veranstaltung",
+        "en-GB": "Event"
+      },
+      "x-odta": "https://semantify.it/ds/ywkngcBEETdh",
+      "fields": [
+        "award",
+        "audience",
+        "contributor",
+        "event_attendance_mode",
+        "event_status",
+        "in_language",
+        "performer",
+        "sponsor",
+        "typical_age_range"
+      ],
+      "blocks": [
+        "links",
+        "media",
+        "dates",
+        "prices"
+      ],
+      "addressKinds": [
+        "location",
+        "organizer"
+      ],
+      "categories": [
+        "01a21000-8800-7909-980f-f82b729e1534"
+      ],
+      "features": [
+        "01a21000-8800-736e-bff5-fb4ddf4ad2f1",
+        "01a21000-8800-78c8-b9c1-b4247d84ba7b"
+      ]
+    },
+    {
+      "id": 3,
+      "key": "gastro",
+      "name": {
+        "de-DE": "Gastronomie",
+        "en-GB": "Gastronomy"
+      },
+      "x-odta": "https://semantify.it/ds/zmoYZEMoSAKS",
+      "fields": [
+        "slogan",
+        "award",
+        "max_attendee_capacity",
+        "distance_down_town",
+        "distance_nearest_airport",
+        "distance_nearest_bus_parking_lot",
+        "distance_nearest_free_parking_space",
+        "distance_nearest_main_train_station",
+        "distance_nearest_public_parking_space",
+        "distance_nearest_public_transport_infrastructure",
+        "currencies_accepted",
+        "price_range",
+        "serves_cuisine",
+        "star_rating"
+      ],
+      "blocks": [
+        "geo",
+        "links",
+        "openingHours",
+        "media",
+        "prices"
+      ],
+      "addressKinds": [
+        "location",
+        "contact_person"
+      ],
+      "categories": [],
+      "features": [
+        "01a21000-8800-7c60-ae78-00aceeacfac5",
+        "01a21000-8800-736e-bff5-fb4ddf4ad2f1",
+        "01a21000-8800-7756-ad10-63173bd7079a",
+        "01a21000-8800-7198-acfb-f28e093bed70",
+        "01a21000-8800-772f-8f55-99ebdab3a94f",
+        "01a21000-8800-7dae-bdff-01386fbedb16",
+        "01a21000-8800-7e31-97e0-5ece0f0e771c",
+        "01a21000-8800-77ca-8641-a5a620fa44bf",
+        "01a21000-8800-7656-b905-42bb254ee9c2"
+      ]
+    },
+    {
+      "id": 4,
+      "key": "tour",
+      "name": {
+        "de-DE": "Tour",
+        "en-GB": "Tour"
+      },
+      "x-odta": "https://semantify.it/ds/hSsrCTQowvYH",
+      "fields": [
+        "award",
+        "difficulty",
+        "downhill_elevation",
+        "duration",
+        "highest_point",
+        "length",
+        "lowest_point",
+        "recommended_equipment",
+        "uphill_elevation",
+        "trail_status"
+      ],
+      "blocks": [
+        "geo",
+        "links",
+        "media"
+      ],
+      "addressKinds": [
+        "operator"
+      ],
+      "categories": [
+        "01a21000-8800-71fe-b671-3e6047390e3b"
+      ],
+      "features": [
+        "01a21000-8800-75b4-b6c4-f88ec35d2c71"
+      ]
+    },
+    {
+      "id": 5,
+      "key": "poi",
+      "name": {
+        "de-DE": "POI",
+        "en-GB": "POI"
+      },
+      "x-odta": "https://semantify.it/ds/gGDiyXWKpGpu",
+      "fields": [
+        "slogan",
+        "award",
+        "max_attendee_capacity",
+        "distance_down_town",
+        "distance_nearest_airport",
+        "distance_nearest_bus_parking_lot",
+        "distance_nearest_free_parking_space",
+        "distance_nearest_main_train_station",
+        "distance_nearest_public_parking_space",
+        "distance_nearest_public_transport_infrastructure"
+      ],
+      "blocks": [
+        "geo",
+        "links",
+        "openingHours",
+        "media",
+        "prices"
+      ],
+      "addressKinds": [
+        "location",
+        "contact_person",
+        "operator"
+      ],
+      "categories": [
+        "01a21000-8800-74d6-ae6d-ba99598d6d66"
+      ],
+      "features": [
+        "01a21000-8800-7c60-ae78-00aceeacfac5",
+        "01a21000-8800-736e-bff5-fb4ddf4ad2f1",
+        "01a21000-8800-7756-ad10-63173bd7079a",
+        "01a21000-8800-7198-acfb-f28e093bed70",
+        "01a21000-8800-772f-8f55-99ebdab3a94f",
+        "01a21000-8800-7dae-bdff-01386fbedb16"
+      ]
+    },
+    {
+      "id": 6,
+      "key": "city",
+      "name": {
+        "de-DE": "Ortsinformation",
+        "en-GB": "City"
+      },
+      "x-odta": "https://semantify.it/ds/ESInPjvLlsNf",
+      "fields": [
+        "award",
+        "alternate_name",
+        "slogan"
+      ],
+      "blocks": [
+        "geo",
+        "links",
+        "media"
+      ],
+      "addressKinds": [
+        "location"
+      ],
+      "categories": [],
+      "features": []
+    },
+    {
+      "id": 201,
+      "key": "certificate",
+      "name": {
+        "de-DE": "Zertifikat",
+        "en-GB": "Certificate"
+      },
+      "x-odta": "https://semantify.it/ds/xshwqVKJWREM",
+      "fields": [
+        "valid_in"
+      ],
+      "blocks": [
+        "links",
+        "media"
+      ],
+      "addressKinds": [
+        "organisation"
+      ],
+      "categories": [],
+      "features": []
+    },
+    {
+      "id": 101,
+      "key": "hotel_room",
+      "name": {
+        "de-DE": "Zimmer",
+        "en-GB": "Room"
+      },
+      "kind": "subitem",
+      "base": "hotel",
+      "x-odta": "schema:containsPlace schema:HotelRoom",
+      "fields": [
+        "beds_double_bed",
+        "beds_king_size_bed",
+        "beds_queen_size_bed",
+        "beds_single_bed",
+        "beds_twin_bed",
+        "beds_full_bed",
+        "beds_wall_bed",
+        "beds_bunk_bed"
+      ],
+      "categories": [],
+      "features": []
+    },
+    {
+      "id": 202,
+      "key": "hotel_accommodation",
+      "name": {
+        "de-DE": "Wohneinheit",
+        "en-GB": "Accommodation unit"
+      },
+      "kind": "subitem",
+      "base": "hotel",
+      "x-odta": "schema:containsPlace schema:Accommodation",
+      "fields": [
+        "floor_size",
+        "floor_level",
+        "room_count",
+        "full_bathroom_count",
+        "bathroom_count",
+        "bedroom_count",
+        "accommodation_category",
+        "partial_bathroom_count"
+      ],
+      "blocks": [
+        "geo",
+        "links",
+        "media"
+      ],
+      "addressKinds": [
+        "location"
+      ],
+      "categories": [],
+      "features": [
+        "01a21000-8800-7c60-ae78-00aceeacfac5",
+        "01a21000-8800-74bf-a24e-b36de26c7266",
+        "01a21000-8800-7dae-bdff-01386fbedb16"
+      ]
+    },
+    {
+      "id": 107,
+      "key": "hotel_conference_room",
+      "name": {
+        "de-DE": "Tagungsraum",
+        "en-GB": "Meeting room"
+      },
+      "kind": "subitem",
+      "base": "hotel",
+      "x-odta": "schema:containsPlace odta:MeetingAndExhibitionArea",
+      "fields": [
+        "capacity_boardroom_seating",
+        "capacity_classroom_seating",
+        "capacity_herringbone_seating",
+        "capacity_hollow_square_seating",
+        "capacity_round_table_seating",
+        "capacity_standing_reception",
+        "capacity_theater_seating",
+        "capacity_u_shape_seating",
+        "number_of_areas",
+        "floor_level",
+        "floor_size",
+        "room_width",
+        "room_height",
+        "room_depth"
+      ],
+      "blocks": [
+        "prices"
+      ],
+      "categories": [],
+      "features": [
+        "01a21000-8800-7c3f-87d6-8c17716b4eb6",
+        "01a21000-8800-71be-b133-efc3e4630d3d",
+        "01a21000-8800-7756-ad10-63173bd7079a",
+        "01a21000-8800-7198-acfb-f28e093bed70"
+      ]
+    },
+    {
+      "id": 203,
+      "key": "gastro_conference_room",
+      "name": {
+        "de-DE": "Tagungsraum",
+        "en-GB": "Meeting room"
+      },
+      "kind": "subitem",
+      "base": "gastro",
+      "x-odta": "schema:containsPlace odta:MeetingAndExhibitionArea",
+      "fields": [
+        "capacity_boardroom_seating",
+        "capacity_classroom_seating",
+        "capacity_herringbone_seating",
+        "capacity_hollow_square_seating",
+        "capacity_round_table_seating",
+        "capacity_standing_reception",
+        "capacity_theater_seating",
+        "capacity_u_shape_seating",
+        "number_of_areas",
+        "floor_level",
+        "floor_size",
+        "room_width",
+        "room_height",
+        "room_depth"
+      ],
+      "blocks": [
+        "prices"
+      ],
+      "categories": [],
+      "features": [
+        "01a21000-8800-7c3f-87d6-8c17716b4eb6",
+        "01a21000-8800-71be-b133-efc3e4630d3d",
+        "01a21000-8800-7756-ad10-63173bd7079a",
+        "01a21000-8800-7198-acfb-f28e093bed70"
+      ]
+    },
+    {
+      "id": 204,
+      "key": "poi_conference_room",
+      "name": {
+        "de-DE": "Tagungsraum",
+        "en-GB": "Meeting room"
+      },
+      "kind": "subitem",
+      "base": "poi",
+      "x-odta": "schema:containsPlace odta:MeetingAndExhibitionArea",
+      "fields": [
+        "capacity_boardroom_seating",
+        "capacity_classroom_seating",
+        "capacity_herringbone_seating",
+        "capacity_hollow_square_seating",
+        "capacity_round_table_seating",
+        "capacity_standing_reception",
+        "capacity_theater_seating",
+        "capacity_u_shape_seating",
+        "number_of_areas",
+        "floor_level",
+        "floor_size",
+        "room_width",
+        "room_height",
+        "room_depth"
+      ],
+      "blocks": [
+        "prices"
+      ],
+      "categories": [],
+      "features": [
+        "01a21000-8800-7c3f-87d6-8c17716b4eb6",
+        "01a21000-8800-71be-b133-efc3e4630d3d",
+        "01a21000-8800-7756-ad10-63173bd7079a",
+        "01a21000-8800-7198-acfb-f28e093bed70"
+      ]
+    },
+    {
+      "id": 205,
+      "key": "poi_landmarks_or_historical_buildings",
+      "name": {
+        "de-DE": "Historisches Bauwerk",
+        "en-GB": "Landmarks or historical buildings"
+      },
+      "kind": "extension",
+      "base": "poi",
+      "baseCategory": "01a21000-8800-775d-a9ac-2056faa8f86f",
+      "x-odta": "https://semantify.it/ds/nFVMlquREalK",
+      "fields": [
+        "architect",
+        "architectural_style"
+      ],
+      "categories": [],
+      "features": [
+        "01a21000-8800-7a60-9eed-710aa90a8109"
+      ]
+    },
+    {
+      "id": 206,
+      "key": "poi_local_business",
+      "name": {
+        "de-DE": "Lokales Geschäft",
+        "en-GB": "Local business"
+      },
+      "kind": "extension",
+      "base": "poi",
+      "baseCategory": "01a21000-8800-7b49-b78e-52574126ef08",
+      "x-odta": "https://semantify.it/ds/dXppPkIfxyxA",
+      "fields": [
+        "currencies_accepted",
+        "price_range"
+      ],
+      "categories": [],
+      "features": [
+        "01a21000-8800-7e31-97e0-5ece0f0e771c"
+      ]
+    },
+    {
+      "id": 207,
+      "key": "poi_museum",
+      "name": {
+        "de-DE": "Museum",
+        "en-GB": "Museum"
+      },
+      "kind": "extension",
+      "base": "poi",
+      "baseCategory": "01a21000-8800-796c-83c1-8227b58b4840",
+      "x-odta": "https://semantify.it/ds/CFdoUqQAkeBa",
+      "fields": [],
+      "categories": [],
+      "features": [
+        "01a21000-8800-7640-97bb-b506aa279e8d"
+      ]
+    },
+    {
+      "id": 208,
+      "key": "poi_park",
+      "name": {
+        "de-DE": "Park",
+        "en-GB": "Park"
+      },
+      "kind": "extension",
+      "base": "poi",
+      "baseCategory": "01a21000-8800-76fc-8a75-2155599058d8",
+      "x-odta": "https://semantify.it/ds/RLKcCbAkOVSM",
+      "fields": [
+        "alternate_name"
+      ],
+      "categories": [],
+      "features": []
+    },
+    {
+      "id": 209,
+      "key": "poi_tourist_attraction",
+      "name": {
+        "de-DE": "Touristische Attraktion",
+        "en-GB": "Tourist attraction"
+      },
+      "kind": "extension",
+      "base": "poi",
+      "baseCategory": "01a21000-8800-7cca-8eb0-4a3ea01d8b87",
+      "x-odta": "https://semantify.it/ds/pxNgHzzhpeUu",
+      "fields": [
+        "tourist_type",
+        "typical_age_range"
+      ],
+      "categories": [],
+      "features": [
+        "01a21000-8800-74bf-a24e-b36de26c7266"
+      ]
+    },
+    {
+      "id": 210,
+      "key": "poi_cave_or_mine",
+      "name": {
+        "de-DE": "Höhle oder Bergwerk",
+        "en-GB": "Cave or mine"
+      },
+      "kind": "extension",
+      "base": "poi",
+      "baseCategory": "01a21000-8800-7557-8ed9-80711c74b6c3",
+      "x-odta": "https://semantify.it/ds/jnZaRInTzjeu",
+      "fields": [
+        "number_of_levels",
+        "number_of_stairs",
+        "path_condition",
+        "drip_activity",
+        "humidity",
+        "temperature",
+        "path_length"
+      ],
+      "categories": [],
+      "features": [
+        "01a21000-8800-77b7-9614-88f2cdda280f"
+      ]
+    },
+    {
+      "id": 211,
+      "key": "poi_event_venue",
+      "name": {
+        "de-DE": "Veranstaltungsort",
+        "en-GB": "Event venue"
+      },
+      "kind": "extension",
+      "base": "poi",
+      "baseCategory": "01a21000-8800-78dc-897f-647794c784ed",
+      "x-odta": "https://semantify.it/ds/aWEGOrOPtOof",
+      "fields": [
+        "available_language"
+      ],
+      "categories": [],
+      "features": [
+        "01a21000-8800-7083-a100-8e91443660b6"
+      ]
+    },
+    {
+      "id": 212,
+      "key": "poi_health_and_beauty_business",
+      "name": {
+        "de-DE": "Gesundheit & Schönheit",
+        "en-GB": "Health and beauty business"
+      },
+      "kind": "extension",
+      "base": "poi",
+      "baseCategory": "01a21000-8800-76cb-81bc-ec68dd9bb0e0",
+      "x-odta": "https://semantify.it/ds/uFXQamNEucCf",
+      "fields": [],
+      "categories": [],
+      "features": [
+        "01a21000-8800-72d1-a158-ce3a4caf17eb",
+        "01a21000-8800-7296-affd-3f71ae7cd796",
+        "01a21000-8800-78ab-bb64-b68213373e5d"
+      ]
+    },
+    {
+      "id": 213,
+      "key": "poi_protected_area_rule",
+      "name": {
+        "de-DE": "Schutzgebietsregel",
+        "en-GB": "Protected area rule"
+      },
+      "kind": "subitem",
+      "base": "poi",
+      "x-odta": "odta:protectedAreaRule odta:ProtectedAreaRule",
+      "fields": [
+        "activity",
+        "activity_place",
+        "activity_permission",
+        "weather_condition",
+        "season",
+        "time_of_day",
+        "minimum_path_width",
+        "comment"
+      ],
+      "blocks": [
+        "media",
+        "dates"
+      ],
+      "addressKinds": [
+        "organisation"
+      ],
+      "categories": [],
+      "features": []
+    },
+    {
+      "id": 214,
+      "key": "poi_legal_document",
+      "name": {
+        "de-DE": "Rechtsgrundlage",
+        "en-GB": "Legal document"
+      },
+      "kind": "subitem",
+      "base": "poi",
+      "x-odta": "odta:legalDocument odta:LegalDocument",
+      "fields": [
+        "legislation_code_number",
+        "legislation_law_number",
+        "legislation_type",
+        "jurisdiction_region",
+        "jurisdiction_country"
+      ],
+      "blocks": [
+        "links"
+      ],
+      "addressKinds": [
+        "organisation"
+      ],
+      "categories": [],
+      "features": []
+    },
+    {
+      "id": 215,
+      "key": "poi_protected_area",
+      "name": {
+        "de-DE": "Schutzgebiet",
+        "en-GB": "Protected Area"
+      },
+      "kind": "extension",
+      "base": "poi",
+      "baseCategory": "01a21000-8800-7411-9516-7259ac04be9f",
+      "x-odta": "https://semantify.it/ds/vmGYKImnycjf",
+      "fields": [
+        "iucn_category"
+      ],
+      "categories": [],
+      "features": []
+    },
+    {
+      "id": 216,
+      "key": "poi_sauna",
+      "name": {
+        "de-DE": "Sauna",
+        "en-GB": "Sauna"
+      },
+      "kind": "extension",
+      "base": "poi",
+      "baseCategory": "01a21000-8800-7edc-8206-510a5bbf7cad",
+      "x-odta": "https://semantify.it/ds/WyKAkGKfqhDb",
+      "fields": [],
+      "categories": [],
+      "features": [
+        "01a21000-8800-72d1-a158-ce3a4caf17eb"
+      ]
+    }
+  ],
+  "relationTypes": [
+    {
+      "key": "contained_in",
+      "name": {
+        "de-DE": "liegt in",
+        "en-GB": "contained in"
+      },
+      "inverseName": {
+        "de-DE": "umfasst",
+        "en-GB": "contains"
+      },
+      "schemaOrg": "containedInPlace",
+      "inverseSchemaOrg": "containsPlace",
+      "sourceTypes": [
+        "hotel",
+        "gastro",
+        "tour",
+        "poi",
+        "city"
+      ],
+      "targetTypes": [
+        "hotel",
+        "gastro",
+        "poi",
+        "city"
+      ],
+      "x-odta": [
+        "^schema:containsPlace",
+        "schema:containedInPlace"
+      ]
+    },
+    {
+      "key": "location",
+      "name": {
+        "de-DE": "findet statt in",
+        "en-GB": "takes place at"
+      },
+      "inverseName": {
+        "de-DE": "Veranstaltungsort von",
+        "en-GB": "venue of"
+      },
+      "schemaOrg": "location",
+      "inverseSchemaOrg": "event",
+      "sourceTypes": [
+        "event"
+      ],
+      "targetTypes": [
+        "hotel",
+        "gastro",
+        "poi",
+        "city"
+      ],
+      "x-odta": [
+        "^schema:event",
+        "schema:location"
+      ]
+    },
+    {
+      "key": "sub_event_of",
+      "name": {
+        "de-DE": "gehört zur Veranstaltung",
+        "en-GB": "sub-event of"
+      },
+      "inverseName": {
+        "de-DE": "umfasst die Veranstaltung",
+        "en-GB": "has sub-event"
+      },
+      "schemaOrg": "superEvent",
+      "inverseSchemaOrg": "subEvent",
+      "sourceTypes": [
+        "event"
+      ],
+      "targetTypes": [
+        "event"
+      ],
+      "x-odta": [
+        "^schema:subEvent",
+        "schema:superEvent"
+      ]
+    },
+    {
+      "key": "section_of",
+      "name": {
+        "de-DE": "Etappe von",
+        "en-GB": "section of"
+      },
+      "inverseName": {
+        "de-DE": "hat Etappe",
+        "en-GB": "has section"
+      },
+      "sourceTypes": [
+        "tour"
+      ],
+      "targetTypes": [
+        "tour"
+      ],
+      "x-odta": [
+        "^odta:containsSection"
+      ]
+    },
+    {
+      "key": "way_point",
+      "name": {
+        "de-DE": "hat Wegpunkt",
+        "en-GB": "has waypoint"
+      },
+      "inverseName": {
+        "de-DE": "Wegpunkt von",
+        "en-GB": "waypoint of"
+      },
+      "sourceTypes": [
+        "tour"
+      ],
+      "targetTypes": [
+        "hotel",
+        "gastro",
+        "poi",
+        "city"
+      ],
+      "x-odta": [
+        "odta:wayPoint"
+      ]
+    },
+    {
+      "key": "start_location",
+      "name": {
+        "de-DE": "startet an",
+        "en-GB": "starts at"
+      },
+      "inverseName": {
+        "de-DE": "Startpunkt von",
+        "en-GB": "start of"
+      },
+      "sourceTypes": [
+        "tour"
+      ],
+      "targetTypes": [
+        "hotel",
+        "gastro",
+        "poi",
+        "city"
+      ],
+      "x-odta": [
+        "odta:startLocation"
+      ]
+    },
+    {
+      "key": "end_location",
+      "name": {
+        "de-DE": "endet an",
+        "en-GB": "ends at"
+      },
+      "inverseName": {
+        "de-DE": "Endpunkt von",
+        "en-GB": "end of"
+      },
+      "sourceTypes": [
+        "tour"
+      ],
+      "targetTypes": [
+        "hotel",
+        "gastro",
+        "poi",
+        "city"
+      ],
+      "x-odta": [
+        "odta:endLocation"
+      ]
+    },
+    {
+      "key": "related_protected_area",
+      "name": {
+        "de-DE": "verwandtes Schutzgebiet",
+        "en-GB": "related protected area"
+      },
+      "symmetric": true,
+      "sourceTypes": [
+        "poi"
+      ],
+      "targetTypes": [
+        "poi"
+      ],
+      "x-odta": [
+        "odta:relatedProtectedArea"
+      ]
+    },
+    {
+      "key": "has_certification",
+      "name": {
+        "de-DE": "hat Zertifikat",
+        "en-GB": "has certificate"
+      },
+      "inverseName": {
+        "de-DE": "vergeben an",
+        "en-GB": "awarded to"
+      },
+      "schemaOrg": "hasCertification",
+      "sourceTypes": [
+        "hotel",
+        "event",
+        "gastro",
+        "tour",
+        "poi",
+        "city"
+      ],
+      "targetTypes": [
+        "certificate"
+      ],
+      "x-odta": [
+        "schema:hasCertification"
+      ]
+    },
+    {
+      "key": "about",
+      "name": {
+        "de-DE": "handelt von",
+        "en-GB": "about"
+      },
+      "inverseName": {
+        "de-DE": "Thema von",
+        "en-GB": "subject of"
+      },
+      "schemaOrg": "about",
+      "inverseSchemaOrg": "subjectOf",
+      "sourceTypes": [
+        "event"
+      ],
+      "targetTypes": [
+        "hotel",
+        "event",
+        "gastro",
+        "tour",
+        "poi",
+        "city"
+      ],
+      "x-odta": [
+        "schema:about"
+      ]
+    }
+  ]
+}
