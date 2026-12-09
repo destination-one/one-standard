@@ -33,6 +33,10 @@ https://raw.githubusercontent.com/destination-one/one-standard/main/catalogs/<fa
 
 Der Ordner einer Familie heißt wie ihr Key. Keys sind nur Kleinbuchstaben, Ziffern und `_` (Vorgabe des Schema Managers), deshalb `destination_data` statt `destination.data`.
 
+### Menügruppe (`navGroup`)
+
+Eigenständige Objektarten können sagen, in welcher Gruppe der Dateneingabe sie in one.data stehen: `places` (Orte & Erlebnisse), `dates` (Termine & Angebote), `stay` (Unterkunft & Gastro), `content` (Inhalte) oder `master` (Stammdaten). one.data übernimmt die Angabe beim Einspielen, solange der Datentyp in der Instanz noch keine Menügruppe hat. Ohne Angabe stehen eingebaute Datentypen an ihrem festen Platz und weitere unter „Weitere Datentypen“. Gesetzt ist sie in `one_data` und `odta`, jeweils ab v2 (v2 = v1 plus Menügruppen). Die Altsystem-Kataloge enthalten nur eingebaute Datentypen und haben deshalb keine.
+
 ### Füllgrad-Varianten (`_fill_<n>`)
 
 Bei den Altsystem-Katalogen gibt es neben dem vollständigen Katalog Varianten, aus denen alle Elemente entfernt wurden, die in den Bestandsdaten zu weniger als `<n>` % gefüllt sind: `_fill_1`, `_fill_2`, `_fill_5` und `_fill_10`. Jede Variante hat einen eigenen `key` und ist damit ein eigener Katalog.
