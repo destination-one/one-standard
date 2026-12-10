@@ -27,6 +27,7 @@ https://raw.githubusercontent.com/destination-one/one-standard/main/catalogs/<fa
 |---|---|---|---|
 | one.data | `one_data` | alpha | Neuer Standard für Tourismus |
 | ODTA | `odta` | | ODTA Domain Specifications v2.2, abgebildet im one.data-Schema |
+| ODTA-ch | `odta_ch` | alpha | Schweizer Standard der Swiss Tourism Data Initiative (Things Tree Juni 2026, Attribute 1.3) mit allen Feldern aus destination.data und Zuordnungen zu den Altdaten; Build-Notizen in `odta_ch.md` |
 | destination.data | `destination_data`, `destination_data_fill_<n>` | legacy | Datenstandard des destination.one-Altsystems |
 | TOURDATA | `tourdata`, `tourdata_fill_<n>` | legacy | Datenstandard des Partners TOURDATA (Altsystem) |
 | destination.data+TOURDATA | `destination_data_tourdata`, `destination_data_tourdata_fill_<n>` | legacy | destination.data und TOURDATA kombiniert |
