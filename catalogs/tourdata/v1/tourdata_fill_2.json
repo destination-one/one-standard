@@ -83,6 +83,14 @@
       "sortOrder": 90
     },
     {
+      "key": "opening_hours",
+      "label": {
+        "de-DE": "Öffnungszeiten",
+        "en-GB": "Opening hours"
+      },
+      "sortOrder": 35
+    },
+    {
       "key": "other",
       "label": {
         "de-DE": "Sonstiges"
@@ -1132,11 +1140,38 @@
       },
       "x-ui": {
         "label": {
-          "de-DE": "Küchenzeiten"
+          "de-DE": "Hinweise zu Küchenzeiten",
+          "en-GB": "Notes on kitchen hours"
         },
         "group": "kitchen",
         "section": "Informationen",
         "widget": "i18n-text"
+      }
+    },
+    "kitchen_hours": {
+      "id": "01a27fd4-f8b2-7eaa-8eed-baa7fe6a596a",
+      "kind": "text",
+      "isRepeatable": false,
+      "x-ui": {
+        "label": {
+          "de-DE": "Küchenzeiten",
+          "en-GB": "Kitchen hours"
+        },
+        "group": "opening_hours",
+        "widget": "opening-hours-editor"
+      }
+    },
+    "delivery_hours": {
+      "id": "01a27fd4-f8b3-7bb8-89ce-44f009acb634",
+      "kind": "text",
+      "isRepeatable": false,
+      "x-ui": {
+        "label": {
+          "de-DE": "Lieferzeiten",
+          "en-GB": "Delivery hours"
+        },
+        "group": "opening_hours",
+        "widget": "opening-hours-editor"
       }
     },
     "kitchen_specialties": {
@@ -38067,6 +38102,8 @@
         "room_beer_garden_seats",
         "room_other",
         "kitchen_times",
+        "kitchen_hours",
+        "delivery_hours",
         "kitchen_specialties",
         "feratel_id",
         "tiscover_id",
