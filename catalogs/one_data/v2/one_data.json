@@ -31,6 +31,14 @@
       "sortOrder": 30
     },
     {
+      "key": "opening_hours",
+      "label": {
+        "de-DE": "Öffnungszeiten",
+        "en-GB": "Opening hours"
+      },
+      "sortOrder": 35
+    },
+    {
       "key": "equipment",
       "label": {
         "de-DE": "Ausstattung & Kapazität",
@@ -2993,11 +3001,38 @@
       },
       "x-ui": {
         "label": {
-          "de-DE": "Küchenzeiten"
+          "de-DE": "Hinweise zu Küchenzeiten",
+          "en-GB": "Notes on kitchen hours"
         },
         "group": "details",
         "widget": "i18n-text",
         "section": "Gastronomie"
+      }
+    },
+    "kitchen_hours": {
+      "id": "01a27fd4-f8b2-7eaa-8eed-baa7fe6a596a",
+      "kind": "text",
+      "isRepeatable": false,
+      "x-ui": {
+        "label": {
+          "de-DE": "Küchenzeiten",
+          "en-GB": "Kitchen hours"
+        },
+        "group": "opening_hours",
+        "widget": "opening-hours-editor"
+      }
+    },
+    "delivery_hours": {
+      "id": "01a27fd4-f8b3-7bb8-89ce-44f009acb634",
+      "kind": "text",
+      "isRepeatable": false,
+      "x-ui": {
+        "label": {
+          "de-DE": "Lieferzeiten",
+          "en-GB": "Delivery hours"
+        },
+        "group": "opening_hours",
+        "widget": "opening-hours-editor"
       }
     },
     "kitchen_specialties": {
@@ -71492,6 +71527,8 @@
         "ebike_charging",
         "count_ev_charging_station",
         "kitchen_times",
+        "kitchen_hours",
+        "delivery_hours",
         "kitchen_specialties",
         "kitchencat_other",
         "f_menu_url",

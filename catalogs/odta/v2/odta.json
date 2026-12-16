@@ -32,6 +32,14 @@
       "sortOrder": 30
     },
     {
+      "key": "opening_hours",
+      "label": {
+        "de-DE": "Öffnungszeiten",
+        "en-GB": "Opening hours"
+      },
+      "sortOrder": 35
+    },
+    {
       "key": "equipment",
       "label": {
         "de-DE": "Ausstattung & Kapazität",
@@ -1983,6 +1991,32 @@
             "en-GB": "IUCN 6"
           }
         }
+      }
+    },
+    "kitchen_hours": {
+      "id": "01a27fd4-f8b2-7eaa-8eed-baa7fe6a596a",
+      "kind": "text",
+      "isRepeatable": false,
+      "x-ui": {
+        "label": {
+          "de-DE": "Küchenzeiten",
+          "en-GB": "Kitchen hours"
+        },
+        "group": "opening_hours",
+        "widget": "opening-hours-editor"
+      }
+    },
+    "delivery_hours": {
+      "id": "01a27fd4-f8b3-7bb8-89ce-44f009acb634",
+      "kind": "text",
+      "isRepeatable": false,
+      "x-ui": {
+        "label": {
+          "de-DE": "Lieferzeiten",
+          "en-GB": "Delivery hours"
+        },
+        "group": "opening_hours",
+        "widget": "opening-hours-editor"
       }
     }
   },
@@ -5856,7 +5890,9 @@
         "currencies_accepted",
         "price_range",
         "serves_cuisine",
-        "star_rating"
+        "star_rating",
+        "kitchen_hours",
+        "delivery_hours"
       ],
       "blocks": [
         "geo",
